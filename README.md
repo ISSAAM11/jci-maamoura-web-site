@@ -90,3 +90,9 @@ git push
 ```
 
 Si l'adresse change, écrivez la nouvelle dans `siteUrl` (`content/settings.json`) et relancez `node build.js`. Elle sert à l'image d'aperçu sur Facebook et WhatsApp, et aide Google à trouver les trois langues.
+
+## Licence
+
+- **Code** (`build.js`, `src/style.css`, `src/script.js` et la structure des pages) : open source, sous [licence MIT](LICENSE). Vous pouvez le réutiliser et le modifier.
+- **Photos, textes et logos** (`content`, `src/images` et leurs copies dans `docs`) : non couverts par la licence MIT. Ils appartiennent à JCI Maamoura, à la JCI, à ses partenaires ou à leurs auteurs. Ne les réutilisez pas sans autorisation.
+- **Police Readex Pro** (`src/fonts`) : SIL Open Font License 1.1.

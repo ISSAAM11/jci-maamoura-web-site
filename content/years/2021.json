@@ -1,0 +1,758 @@
+{
+  "year": 2021,
+  "summary": {
+    "fr": "Des formations en ligne avec d’autres JCI de Tunisie.",
+    "ar": "دورات تكوينية عن بعد مع غرف أخرى من تونس.",
+    "en": "Online training with other JCI organisations of Tunisia."
+  },
+  "stats": [
+    {
+      "value": "7",
+      "label": {
+        "fr": "formations",
+        "ar": "دورة تكوينية",
+        "en": "training sessions"
+      }
+    },
+    {
+      "value": "2",
+      "label": {
+        "fr": "forums",
+        "ar": "منتديان",
+        "en": "forums"
+      }
+    },
+    {
+      "value": "5",
+      "label": {
+        "fr": "projets au programme",
+        "ar": "مشاريع مبرمجة",
+        "en": "projects in the programme"
+      }
+    }
+  ],
+  "cover": {
+    "file": "poster-abc-jci-training-2-march.jpg",
+    "alt": {
+      "fr": "Affiche de la formation « Les ABC de la JCI », 2 mars 2021",
+      "ar": "ملصق دورة أساسيات JCI، 2 مارس 2021",
+      "en": "Poster of the ABC of JCI training, 2 March 2021"
+    },
+    "poster": "#F3F3F3"
+  },
+  "actionsTitle": {
+    "fr": "Le programme de 2021",
+    "ar": "برنامج سنة 2021",
+    "en": "The 2021 programme"
+  },
+  "actionsIntro": {
+    "fr": "Projets inscrits au programme du 31 janvier 2021.",
+    "ar": "مشاريع مدرجة في برنامج 31 جانفي 2021.",
+    "en": "Projects included in the programme of 31 January 2021."
+  },
+  "actions": [
+    {
+      "date": {
+        "fr": "Mai et juin",
+        "ar": "ماي وجوان",
+        "en": "May and June"
+      },
+      "title": "طريقنا المزيان",
+      "text": {
+        "fr": "Embellir la route de la plage avant l’été : bancs, nettoyage et décoration.",
+        "ar": "العناية بطريق الشاطئ قبل الصيف: مقاعد وتنظيف وتزويق.",
+        "en": "Looking after the beach road before summer: benches, cleaning and decoration."
+      }
+    },
+    {
+      "date": {
+        "fr": "De mai à septembre",
+        "ar": "من ماي إلى سبتمبر",
+        "en": "May to September"
+      },
+      "title": "متعاونين كلنا ناجحين 2",
+      "text": {
+        "fr": "Deuxième collecte de livres et de fournitures pour des élèves de familles dans le besoin.",
+        "ar": "الحملة الثانية لجمع الكتب والأدوات المدرسية لفائدة تلاميذ من عائلات معوزة.",
+        "en": "Second collection of books and school supplies for pupils from families in need."
+      },
+      "photos": [
+        {
+          "file": "four-people-stand-around-schoolbags-collected.jpg",
+          "alt": {
+            "fr": "Quatre personnes autour des cartables collectés",
+            "ar": "أربعة أشخاص حول المحافظ المدرسية التي تم جمعها",
+            "en": "Four people stand around the schoolbags collected"
+          }
+        },
+        {
+          "file": "volunteers-sort-piles-school-books.jpg",
+          "alt": {
+            "fr": "Des bénévoles trient des piles de livres scolaires",
+            "ar": "متطوعون يفرزون أكداس الكتب المدرسية",
+            "en": "Volunteers sort piles of school books"
+          }
+        },
+        {
+          "file": "volunteers-pose-selfie-under-red-tent.jpg",
+          "alt": {
+            "fr": "Des bénévoles en selfie sous la tente rouge de la collecte",
+            "ar": "متطوعون في صورة جماعية تحت خيمة جمع التبرعات",
+            "en": "Volunteers pose for a selfie under the red tent of the collection"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Première édition, 2020",
+        "ar": "الدورة الأولى، 2020",
+        "en": "First edition, 2020"
+      }
+    },
+    {
+      "date": {
+        "fr": "Après les résultats du baccalauréat",
+        "ar": "بعد نتائج البكالوريا",
+        "en": "After the baccalaureate results"
+      },
+      "title": "بداية المشوار... حسن الاختيار",
+      "text": {
+        "fr": "Une rencontre avec des enseignants, des étudiants et des professionnels pour aider les bacheliers à choisir leurs études.",
+        "ar": "ندوة مع أساتذة وطلبة ومهنيين لمساعدة الناجحين في البكالوريا على اختيار دراستهم.",
+        "en": "A meeting with teachers, students and professionals to help new graduates choose their studies."
+      }
+    },
+    {
+      "date": {
+        "fr": "Toute l’année",
+        "ar": "مدار السنة",
+        "en": "All year"
+      },
+      "title": "ثروة أولادنا... حضارة أجدادنا",
+      "text": {
+        "fr": "Des panneaux et de courtes vidéos pour mieux faire connaître les sites historiques de Maamoura.",
+        "ar": "لافتات ومقاطع مصورة للتعريف بالمواقع والمعالم الأثرية بالمعمورة.",
+        "en": "Signs and short videos to make the historic sites of Maamoura better known."
+      }
+    },
+    {
+      "date": {
+        "fr": "Toute l’année",
+        "ar": "مدار السنة",
+        "en": "All year"
+      },
+      "title": {
+        "fr": "Bibliothèque en ligne, phase 2",
+        "ar": "المكتبة الإلكترونية 2",
+        "en": "Online library, phase two"
+      },
+      "text": {
+        "fr": "Développement de l’application et du site d’échange de livres et de revues.",
+        "ar": "برمجة التطبيقة وموقع الواب لتبادل الكتب والمجلات.",
+        "en": "Building the app and the website for exchanging books and magazines."
+      }
+    }
+  ],
+  "plannedTrainings": [
+    {
+      "title": {
+        "fr": "Rédiger son CV",
+        "ar": "كتابة السيرة الذاتية",
+        "en": "Writing your CV"
+      },
+      "when": {
+        "fr": "Février",
+        "ar": "فيفري",
+        "en": "February"
+      }
+    },
+    {
+      "title": {
+        "fr": "Réussir un entretien d’embauche",
+        "ar": "النجاح في مقابلة عمل",
+        "en": "Succeeding in a job interview"
+      },
+      "when": {
+        "fr": "Mars",
+        "ar": "مارس",
+        "en": "March"
+      }
+    },
+    {
+      "title": {
+        "fr": "ABC de la JCI",
+        "ar": "أساسيات JCI",
+        "en": "The ABC of JCI"
+      },
+      "when": {
+        "fr": "Avril",
+        "ar": "أفريل",
+        "en": "April"
+      }
+    },
+    {
+      "title": {
+        "fr": "Étude de projet",
+        "ar": "دراسة مشروع",
+        "en": "Planning a project"
+      },
+      "when": {
+        "fr": "Mai",
+        "ar": "ماي",
+        "en": "May"
+      }
+    },
+    {
+      "title": {
+        "fr": "Gestion de projet",
+        "ar": "إدارة مشروع",
+        "en": "Managing a project"
+      },
+      "when": {
+        "fr": "Juin",
+        "ar": "جوان",
+        "en": "June"
+      }
+    },
+    {
+      "title": {
+        "fr": "Vendre un projet",
+        "ar": "تسويق مشروع",
+        "en": "Selling a project"
+      },
+      "when": {
+        "fr": "Juillet",
+        "ar": "جويلية",
+        "en": "July"
+      }
+    },
+    {
+      "title": {
+        "fr": "Gestion d’équipe",
+        "ar": "إدارة فريق",
+        "en": "Managing a team"
+      },
+      "when": {
+        "fr": "Août",
+        "ar": "أوت",
+        "en": "August"
+      }
+    },
+    {
+      "title": {
+        "fr": "Personal branding",
+        "ar": "بناء الهوية المهنية",
+        "en": "Personal branding"
+      },
+      "when": {
+        "fr": "Septembre",
+        "ar": "سبتمبر",
+        "en": "September"
+      }
+    },
+    {
+      "title": {
+        "fr": "Anglais",
+        "ar": "اللغة الإنجليزية",
+        "en": "English"
+      },
+      "when": {
+        "fr": "Toute l’année",
+        "ar": "مدار السنة",
+        "en": "All year"
+      }
+    }
+  ],
+  "plannedMeetups": [
+    {
+      "title": "Coffee talk",
+      "when": {
+        "fr": "Mars",
+        "ar": "مارس",
+        "en": "March"
+      }
+    },
+    {
+      "title": {
+        "fr": "Soirées de Ramadan",
+        "ar": "سهرات رمضانية",
+        "en": "Ramadan evenings"
+      },
+      "when": {
+        "fr": "Avril",
+        "ar": "أفريل",
+        "en": "April"
+      }
+    },
+    {
+      "title": {
+        "fr": "Soirées à la plage",
+        "ar": "مسامرات شاطئية",
+        "en": "Evenings on the beach"
+      },
+      "when": {
+        "fr": "Juin",
+        "ar": "جوان",
+        "en": "June"
+      }
+    },
+    {
+      "title": {
+        "fr": "Recrutement et intégration",
+        "ar": "حصص انتداب وإدماج",
+        "en": "Recruitment and integration"
+      },
+      "when": {
+        "fr": "Juillet",
+        "ar": "جويلية",
+        "en": "July"
+      }
+    },
+    {
+      "title": {
+        "fr": "Premier anniversaire",
+        "ar": "الاحتفال بالعام الأول",
+        "en": "First anniversary"
+      },
+      "when": {
+        "fr": "Août",
+        "ar": "أوت",
+        "en": "August"
+      }
+    }
+  ],
+  "plannedTitles": [
+    {
+      "fr": "Formations prévues",
+      "ar": "الدورات التكوينية المبرمجة",
+      "en": "Planned training"
+    },
+    {
+      "fr": "Rencontres prévues",
+      "ar": "اللقاءات المبرمجة",
+      "en": "Planned gatherings"
+    }
+  ],
+  "trainingsTitle": {
+    "fr": "Nos formations",
+    "ar": "دوراتنا التكوينية",
+    "en": "Our training"
+  },
+  "trainingsIntro": {
+    "fr": "Sept séances en ligne entre février et mars 2021, organisées pour la plupart avec d’autres JCI.",
+    "ar": "سبع حصص عن بعد بين فيفري ومارس 2021، نُظّم أغلبها مع غرف أخرى.",
+    "en": "Seven online sessions between February and March 2021, most of them run with other JCI organisations."
+  },
+  "sessions": [
+    {
+      "date": {
+        "fr": "22 février 2021",
+        "ar": "22 فيفري 2021",
+        "en": "22 February 2021"
+      },
+      "title": {
+        "fr": "Art oratoire et débat",
+        "ar": "فن الخطابة والمناظرة",
+        "en": "Public speaking and debate"
+      },
+      "text": {
+        "fr": "Une session d’information sur les compétitions d’art oratoire et de débat de la JCI.",
+        "ar": "حصة إعلامية حول مسابقات فن الخطابة والمناظرة في JCI.",
+        "en": "An information session on the JCI public speaking and debate competitions."
+      },
+      "photos": [
+        {
+          "file": "poster-session-public-speaking-debate-22.jpg",
+          "alt": {
+            "fr": "Affiche de la session « Art oratoire et débat », 22 février 2021",
+            "ar": "ملصق حصة فن الخطابة والمناظرة، 22 فيفري 2021",
+            "en": "Poster of the session on public speaking and debate, 22 February 2021"
+          },
+          "poster": "#660202"
+        },
+        {
+          "file": "speaker-screen-beside-outline-session.jpg",
+          "alt": {
+            "fr": "L’intervenant à l’écran, à côté du plan de la session",
+            "ar": "المتدخل على الشاشة بجانب محاور الحصة",
+            "en": "The speaker on screen beside the outline of the session"
+          },
+          "poster": "#1A1A1A"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Formateur",
+            "ar": "المكوّن",
+            "en": "Trainer"
+          },
+          "value": {
+            "fr": "Amine Belhadj Braeik",
+            "ar": "أمين بلحاج براييك",
+            "en": "Amine Belhadj Braeik"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "25 février 2021",
+        "ar": "25 فيفري 2021",
+        "en": "25 February 2021"
+      },
+      "title": {
+        "fr": "Gestion d’une OLM",
+        "ar": "تسيير غرفة محلية",
+        "en": "Running a local JCI organisation"
+      },
+      "text": {
+        "fr": "Première séance du forum « JCI: On the Right Path ».",
+        "ar": "الحصة الأولى من منتدى «JCI: On the Right Path».",
+        "en": "First session of the forum “JCI: On the Right Path”."
+      },
+      "photos": [
+        {
+          "file": "poster-training-running-local-organisation.jpg",
+          "alt": {
+            "fr": "Affiche de la formation « Gestion d’une OLM »",
+            "ar": "ملصق دورة تسيير غرفة محلية",
+            "en": "Poster of the training on running a local organisation"
+          },
+          "poster": "#015758"
+        },
+        {
+          "file": "screen-capture-session-25-february.jpg",
+          "alt": {
+            "fr": "Capture de la séance du 25 février",
+            "ar": "صورة من حصة 25 فيفري",
+            "en": "Screen capture of the session of 25 February"
+          },
+          "poster": "#F2F1EF"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "JCI Bouhjar",
+            "ar": "JCI بوحجر",
+            "en": "JCI Bouhjar"
+          }
+        },
+        {
+          "label": {
+            "fr": "Formateur",
+            "ar": "المكوّن",
+            "en": "Trainer"
+          },
+          "value": {
+            "fr": "Hichem Elamri",
+            "ar": "هشام العامري",
+            "en": "Hichem Elamri"
+          }
+        },
+        {
+          "label": {
+            "fr": "Participants",
+            "ar": "المشاركون",
+            "en": "Participants"
+          },
+          "value": "18"
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "26 février 2021",
+        "ar": "26 فيفري 2021",
+        "en": "26 February 2021"
+      },
+      "title": {
+        "fr": "Rôle des vice-présidents",
+        "ar": "دور نواب الرئيس",
+        "en": "The role of vice-presidents"
+      },
+      "text": {
+        "fr": "Deuxième séance du forum « JCI: On the Right Path ».",
+        "ar": "الحصة الثانية من منتدى «JCI: On the Right Path».",
+        "en": "Second session of the forum “JCI: On the Right Path”."
+      },
+      "photos": [
+        {
+          "file": "poster-training-role-vice-presidents.jpg",
+          "alt": {
+            "fr": "Affiche de la formation « Rôle des VP »",
+            "ar": "ملصق دورة دور نواب الرئيس",
+            "en": "Poster of the training on the role of vice-presidents"
+          },
+          "poster": "#015758"
+        },
+        {
+          "file": "screen-capture-session-26-february.jpg",
+          "alt": {
+            "fr": "Capture de la séance du 26 février",
+            "ar": "صورة من حصة 26 فيفري",
+            "en": "Screen capture of the session of 26 February"
+          },
+          "poster": "#F2F1EF"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "JCI Bouhjar",
+            "ar": "JCI بوحجر",
+            "en": "JCI Bouhjar"
+          }
+        },
+        {
+          "label": {
+            "fr": "Formateurs",
+            "ar": "المكوّنان",
+            "en": "Trainers"
+          },
+          "value": {
+            "fr": "Naïm Hajjem, Idriss Bediss",
+            "ar": "نعيم حجّام، ادريس باديس",
+            "en": "Naïm Hajjem, Idriss Bediss"
+          }
+        },
+        {
+          "label": {
+            "fr": "Participants",
+            "ar": "المشاركون",
+            "en": "Participants"
+          },
+          "value": "22"
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "2 mars 2021",
+        "ar": "2 مارس 2021",
+        "en": "2 March 2021"
+      },
+      "title": {
+        "fr": "ABC de la JCI",
+        "ar": "أساسيات JCI",
+        "en": "The ABC of JCI"
+      },
+      "photos": [
+        {
+          "file": "poster-abc-jci-training-2-march.jpg",
+          "alt": {
+            "fr": "Affiche de la formation « Les ABC de la JCI », 2 mars 2021",
+            "ar": "ملصق دورة أساسيات JCI، 2 مارس 2021",
+            "en": "Poster of the ABC of JCI training, 2 March 2021"
+          },
+          "poster": "#F3F3F3"
+        },
+        {
+          "file": "screen-capture-session-2-march.jpg",
+          "alt": {
+            "fr": "Capture de la séance du 2 mars",
+            "ar": "صورة من حصة 2 مارس",
+            "en": "Screen capture of the session of 2 March"
+          },
+          "poster": "#F3F3F1"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "JCI Bouhjar",
+            "ar": "JCI بوحجر",
+            "en": "JCI Bouhjar"
+          }
+        },
+        {
+          "label": {
+            "fr": "Formateur",
+            "ar": "المكوّن",
+            "en": "Trainer"
+          },
+          "value": {
+            "fr": "Wajih Hassine",
+            "ar": "وجيه حسين",
+            "en": "Wajih Hassine"
+          }
+        },
+        {
+          "label": {
+            "fr": "Participants",
+            "ar": "المشاركون",
+            "en": "Participants"
+          },
+          "value": "38"
+        }
+      ]
+    }
+  ],
+  "forum": {
+    "date": {
+      "fr": "Du 24 au 26 mars 2021",
+      "ar": "من 24 إلى 26 مارس 2021",
+      "en": "24 to 26 March 2021"
+    },
+    "title": {
+      "fr": "Forum : les premiers pas vers le professionnalisme",
+      "ar": "منتدى: الخطوات الأولى نحو الحياة المهنية",
+      "en": "Forum: first steps towards professional life"
+    },
+    "text": {
+      "fr": "Trois soirées en ligne pour aider les jeunes à préparer leur vie professionnelle.",
+      "ar": "ثلاث أمسيات عن بعد لمساعدة الشباب على الاستعداد للحياة المهنية.",
+      "en": "Three online evenings to help young people prepare for working life."
+    },
+    "photos": [
+      {
+        "file": "poster-forum-first-steps-towards-professional.jpg",
+        "alt": {
+          "fr": "Affiche du forum « Les premiers pas vers le professionnalisme »",
+          "ar": "ملصق منتدى الخطوات الأولى نحو الحياة المهنية",
+          "en": "Poster of the forum “First steps towards professional life”"
+        },
+        "poster": "#E1DDDC"
+      }
+    ],
+    "facts": [
+      {
+        "label": {
+          "fr": "Avec",
+          "ar": "مع",
+          "en": "With"
+        },
+        "value": {
+          "fr": "JCI Enfidha, Les Leaders, Sidi Bouzid, Gabès et Menzel Bourguiba",
+          "ar": "JCI النفيضة وLes Leaders وسيدي بوزيد وقابس ومنزل بورقيبة",
+          "en": "JCI Enfidha, Les Leaders, Sidi Bouzid, Gabes and Menzel Bourguiba"
+        }
+      }
+    ],
+    "sessions": [
+      {
+        "date": {
+          "fr": "24 mars 2021",
+          "ar": "24 مارس 2021",
+          "en": "24 March 2021"
+        },
+        "title": {
+          "fr": "Profil LinkedIn",
+          "ar": "الملف الشخصي على LinkedIn",
+          "en": "The LinkedIn profile"
+        },
+        "photos": [
+          {
+            "file": "poster-linkedin-training-24-march.jpg",
+            "alt": {
+              "fr": "Affiche de la formation LinkedIn, 24 mars",
+              "ar": "ملصق دورة LinkedIn، 24 مارس",
+              "en": "Poster of the LinkedIn training, 24 March"
+            }
+          }
+        ],
+        "facts": [
+          {
+            "label": {
+              "fr": "Formateur",
+              "ar": "المكوّن",
+              "en": "Trainer"
+            },
+            "value": {
+              "fr": "Adel Hedhili",
+              "ar": "عادل الهذيلي",
+              "en": "Adel Hedhili"
+            }
+          }
+        ]
+      },
+      {
+        "date": {
+          "fr": "25 mars 2021",
+          "ar": "25 مارس 2021",
+          "en": "25 March 2021"
+        },
+        "title": {
+          "fr": "Réussir un entretien d’embauche",
+          "ar": "النجاح في مقابلة عمل",
+          "en": "Succeeding in a job interview"
+        },
+        "photos": [
+          {
+            "file": "poster-job-interview-training-25-march.jpg",
+            "alt": {
+              "fr": "Affiche de la formation à l’entretien, 25 mars",
+              "ar": "ملصق دورة مقابلة العمل، 25 مارس",
+              "en": "Poster of the job interview training, 25 March"
+            }
+          }
+        ],
+        "facts": [
+          {
+            "label": {
+              "fr": "Formateur",
+              "ar": "المكوّن",
+              "en": "Trainer"
+            },
+            "value": {
+              "fr": "Mohamed Hedi Allouche",
+              "ar": "محمد الهادي علوش",
+              "en": "Mohamed Hedi Allouche"
+            }
+          }
+        ]
+      },
+      {
+        "date": {
+          "fr": "26 mars 2021",
+          "ar": "26 مارس 2021",
+          "en": "26 March 2021"
+        },
+        "title": {
+          "fr": "Réussir son PFE",
+          "ar": "النجاح في مشروع التخرج",
+          "en": "Making a success of your final-year project"
+        },
+        "photos": [
+          {
+            "file": "poster-final-year-project-training-26.jpg",
+            "alt": {
+              "fr": "Affiche de la formation « Réussir ton PFE », 26 mars",
+              "ar": "ملصق دورة النجاح في مشروع التخرج، 26 مارس",
+              "en": "Poster of the final-year project training, 26 March"
+            }
+          }
+        ],
+        "facts": [
+          {
+            "label": {
+              "fr": "Formateur",
+              "ar": "المكوّن",
+              "en": "Trainer"
+            },
+            "value": {
+              "fr": "Meriem Fehri",
+              "ar": "مريم الفهري",
+              "en": "Meriem Fehri"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

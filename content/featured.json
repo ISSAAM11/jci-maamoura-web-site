@@ -1,0 +1,309 @@
+[
+  {
+    "date": {
+      "fr": "2020 et 2024",
+      "ar": "2020 و2024",
+      "en": "2020 and 2024"
+    },
+    "title": "متعاونين كلنا ناجحين",
+    "text": {
+      "fr": "Des fournitures et des livres scolaires collectés pour des élèves de familles dans le besoin.",
+      "ar": "جمع الأدوات والكتب المدرسية لفائدة تلاميذ من عائلات محتاجة.",
+      "en": "School supplies and books collected for pupils from families in need."
+    },
+    "photos": [
+      {
+        "file": "four-people-stand-around-schoolbags-collected.jpg",
+        "alt": {
+          "fr": "Quatre personnes autour des cartables collectés",
+          "ar": "أربعة أشخاص حول المحافظ المدرسية التي تم جمعها",
+          "en": "Four people stand around the schoolbags collected"
+        }
+      },
+      {
+        "file": "two-volunteers-beside-tall-stacks-school.jpg",
+        "alt": {
+          "fr": "Deux bénévoles à côté de grandes piles de livres scolaires",
+          "ar": "متطوعان بجانب أكداس عالية من الكتب المدرسية",
+          "en": "Two volunteers beside tall stacks of school books"
+        }
+      },
+      {
+        "file": "volunteers-pose-selfie-under-red-tent.jpg",
+        "alt": {
+          "fr": "Des bénévoles en selfie sous la tente rouge de la collecte",
+          "ar": "متطوعون في صورة جماعية تحت خيمة جمع التبرعات",
+          "en": "Volunteers pose for a selfie under the red tent of the collection"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "label": {
+          "fr": "Avec",
+          "ar": "مع",
+          "en": "With"
+        },
+        "value": {
+          "fr": "Croissant-Rouge tunisien de Béni Khiar, maison des jeunes",
+          "ar": "الهلال الأحمر التونسي ببني خيار، دار الشباب",
+          "en": "Tunisian Red Crescent of Beni Khiar, the youth centre"
+        }
+      }
+    ]
+  },
+  {
+    "date": {
+      "fr": "21 et 22 juin 2025",
+      "ar": "21 و22 جوان 2025",
+      "en": "21 and 22 June 2025"
+    },
+    "title": "DigiCamp",
+    "text": {
+      "fr": "Un bootcamp de deux jours de formation au marketing digital et à la création de contenu, conclu par une compétition devant un jury.",
+      "ar": "معسكر تكويني على مدى يومين في التسويق الرقمي وصناعة المحتوى، اختُتم بمسابقة أمام لجنة تحكيم.",
+      "en": "A two-day training bootcamp on digital marketing and content creation, ending with a competition before a jury."
+    },
+    "photos": [
+      {
+        "file": "digicamp-participants-raise-fists-with-prizes.jpg",
+          "pos": "50% 52%",
+        "alt": {
+          "fr": "Quatre jeunes du DigiCamp lèvent le poing, leurs cadeaux en main, entourés de quatre femmes",
+          "ar": "أربعة شبان من DigiCamp يرفعون قبضاتهم وهم يحملون هداياهم، وإلى جانبهم أربع نساء",
+          "en": "Four young people at DigiCamp raise their fists, holding their gifts, with four women beside them"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "label": {
+          "fr": "Avec",
+          "ar": "مع",
+          "en": "With"
+        },
+        "value": {
+          "fr": "JCI Kairouan",
+          "ar": "JCI القيروان",
+          "en": "JCI Kairouan"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026",
+    "title": {
+      "fr": "Foundou el Maamoura",
+      "ar": "فوندو المعمورة",
+      "en": "Foundou el Maamoura"
+    },
+    "text": {
+      "fr": "De courtes vidéos sur le patrimoine historique, culturel et local de Maamoura, tournées avec celles et ceux qui le font vivre.",
+      "ar": "فيديوهات قصيرة عن التراث التاريخي والثقافي والمحلي للمعمورة، مع من يحافظون عليه.",
+      "en": "Short videos on the historic, cultural and local heritage of Maamoura, filmed with the people who keep it alive."
+    },
+    "photos": [
+      {
+        "file": "presenter-interviews-older-woman-sorting-green.jpg",
+        "alt": {
+          "fr": "Une présentatrice interviewe une femme âgée qui trie des feuilles vertes",
+          "ar": "مقدّمة تحاور امرأة مسنّة تفرز أوراقًا خضراء",
+          "en": "A presenter interviews an older woman sorting green leaves"
+        },
+        "pos": "50% 25%"
+      },
+      {
+        "file": "woman-speaks-into-microphone-beside-clay.jpg",
+        "alt": {
+          "fr": "Une femme parle au micro à côté de poteries",
+          "ar": "امرأة تتحدّث في الميكروفون بجانب أوانٍ فخّارية",
+          "en": "A woman speaks into a microphone beside clay pots"
+        },
+        "pos": "50% 20%"
+      },
+      {
+        "file": "woman-shop-answers-questions-behind-basket.jpg",
+        "alt": {
+          "fr": "Dans une boutique, une femme répond aux questions derrière un panier de pains garnis",
+          "ar": "امرأة في محل تجيب عن الأسئلة أمام سلة من الخبز المحشو",
+          "en": "A woman in a shop answers questions behind a basket of filled breads"
+        },
+        "pos": "50% 30%"
+      }
+    ],
+    "logo": {
+      "file": "foundou-el-maamoura-logo.png",
+      "alt": {
+        "fr": "Logo de Foundou el Maamoura",
+        "ar": "شعار فوندو المعمورة",
+        "en": "Foundou el Maamoura logo"
+      }
+    },
+    "facts": [
+      {
+        "label": {
+          "fr": "Résultats en 2026",
+          "ar": "النتائج في 2026",
+          "en": "Results in 2026"
+        },
+        "value": {
+          "fr": "1 500 000 vues et 20 vidéos",
+          "ar": "1,500,000 مشاهدة و20 فيديو",
+          "en": "1,500,000 views and 20 videos"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2024",
+    "title": "المعمورة زمان",
+    "text": {
+      "fr": "Un festival du patrimoine et de l’artisanat pour le 27 Ramadan.",
+      "ar": "مهرجان للتراث والصناعات التقليدية ليلة 27 رمضان.",
+      "en": "A festival of heritage and craft for 27 Ramadan."
+    },
+    "photos": [
+      {
+        "file": "musicians-white-drums-seated-front-woven.jpg",
+        "alt": {
+          "fr": "Des musiciens en blanc avec des percussions, assis devant une tenture rouge tissée",
+          "ar": "موسيقيون باللباس الأبيض مع آلات إيقاع أمام نسيج أحمر",
+          "en": "Musicians in white with drums, seated in front of a woven red hanging"
+        }
+      }
+    ]
+  },
+  {
+    "date": {
+      "fr": "21 juin 2020",
+      "ar": "21 جوان 2020",
+      "en": "21 June 2020"
+    },
+    "title": {
+      "fr": "Nettoyage de la plage",
+      "ar": "حملة نظافة الشاطئ",
+      "en": "Beach clean-up"
+    },
+    "text": {
+      "fr": "Nous avons nettoyé la plage de Maamoura avec les associations locales.",
+      "ar": "نظّفنا شاطئ المعمورة مع الجمعيات المحلية.",
+      "en": "We cleaned the beach of Maamoura together with local associations."
+    },
+    "photos": [
+      {
+        "file": "volunteers-fill-blue-bags-litter-beach.jpg",
+        "alt": {
+          "fr": "Des bénévoles remplissent des sacs bleus de déchets sur la plage",
+          "ar": "متطوعون يملؤون أكياسًا زرقاء بالنفايات على الشاطئ",
+          "en": "Volunteers fill blue bags with litter on the beach"
+        }
+      },
+      {
+        "file": "volunteers-spread-along-shore-collect-litter.jpg",
+        "alt": {
+          "fr": "Des bénévoles répartis sur le rivage ramassent les déchets",
+          "ar": "متطوعون على طول الشاطئ يجمعون النفايات",
+          "en": "Volunteers spread along the shore to collect litter"
+        }
+      },
+      {
+        "file": "three-men-rubbish-bags-beach.jpg",
+        "alt": {
+          "fr": "Trois hommes avec des sacs-poubelle sur la plage",
+          "ar": "ثلاثة رجال يحملون أكياس قمامة على الشاطئ",
+          "en": "Three men with rubbish bags on the beach"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "label": {
+          "fr": "Avec",
+          "ar": "مع",
+          "en": "With"
+        },
+        "value": {
+          "fr": "La société civile, la municipalité",
+          "ar": "المجتمع المدني، البلدية",
+          "en": "Local associations, the municipality"
+        }
+      }
+    ]
+  },
+  {
+    "date": {
+      "fr": "Mars et avril 2020",
+      "ar": "مارس وأفريل 2020",
+      "en": "March and April 2020"
+    },
+    "title": {
+      "fr": "Centre d’appel Covid-19",
+      "ar": "مركز نداء كوفيد-19",
+      "en": "Covid-19 call centre"
+    },
+    "text": {
+      "fr": "Des bénévoles ont informé les habitants par téléphone et en ligne, diffusé un autotest et distribué chaque jour des masques gratuits.",
+      "ar": "قام متطوعون بتوعية المواطنين عبر الهاتف والإنترنت، ونشروا استمارة اختبار ذاتي ووزّعوا كمامات مجانية يوميًا.",
+      "en": "Volunteers informed residents by phone and online, shared a self-test form and handed out free masks every day."
+    },
+    "photos": [
+      {
+        "file": "volunteer-answers-call-beside-laptop.jpg",
+        "alt": {
+          "fr": "Une bénévole au téléphone devant un ordinateur portable",
+          "ar": "متطوعة ترد على مكالمة أمام حاسوب محمول",
+          "en": "A volunteer answers a call beside a laptop"
+        }
+      },
+      {
+        "file": "two-young-men-talk-street-one.jpg",
+        "alt": {
+          "fr": "Deux jeunes hommes discutent dans la rue, l’un masqué avec une tablette",
+          "ar": "شابان يتحدثان في الشارع، أحدهما بكمامة ولوحة رقمية",
+          "en": "Two young men talk in the street, one masked and holding a tablet"
+        }
+      },
+      {
+        "file": "covid-19-self-test-form-tablet.jpg",
+        "alt": {
+          "fr": "Le formulaire d’autotest Covid-19 sur une tablette",
+          "ar": "استمارة الاختبار الذاتي لكوفيد-19 على لوحة رقمية",
+          "en": "The Covid-19 self-test form on a tablet"
+        }
+      }
+    ],
+    "facts": [
+      {
+        "label": {
+          "fr": "Avec",
+          "ar": "مع",
+          "en": "With"
+        },
+        "value": {
+          "fr": "La municipalité de Maamoura",
+          "ar": "بلدية المعمورة",
+          "en": "The municipality of Maamoura"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2025",
+    "title": "Junior Canva",
+    "text": {
+      "fr": "Des enfants qui apprennent à créer avec Canva.",
+      "ar": "أطفال يتعلّمون الإبداع باستعمال Canva.",
+      "en": "Children learning to create with Canva."
+    },
+    "photos": [
+      {
+        "file": "children-working-laptops-around-tables-library.jpg",
+        "alt": {
+          "fr": "Des enfants travaillent sur des ordinateurs portables dans une bibliothèque, aidés par des bénévoles",
+          "ar": "أطفال يعملون على حواسيب محمولة في مكتبة بمساعدة متطوّعين",
+          "en": "Children working on laptops around tables in a library, helped by volunteers"
+        }
+      }
+    ]
+  }
+]

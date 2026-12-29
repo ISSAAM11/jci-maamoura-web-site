@@ -1,0 +1,104 @@
+{
+  "year": 2025,
+  "summary": {
+    "fr": "Tunis accueille le Congrès mondial de la JCI, du 4 au 8 novembre.",
+    "ar": "تونس تحتضن المؤتمر العالمي لـ JCI من 4 إلى 8 نوفمبر.",
+    "en": "Tunis hosts the JCI World Congress, 4 to 8 November."
+  },
+  "cover": {
+    "file": "children-working-laptops-around-tables-library.jpg",
+    "alt": {
+      "fr": "Des enfants travaillent sur des ordinateurs portables dans une bibliothèque, aidés par des bénévoles",
+      "ar": "أطفال يعملون على حواسيب محمولة في مكتبة بمساعدة متطوّعين",
+      "en": "Children working on laptops around tables in a library, helped by volunteers"
+    }
+  },
+  "actionsTitle": {
+    "fr": "Toutes les actions de 2025",
+    "ar": "كل أعمال سنة 2025",
+    "en": "All the actions of 2025"
+  },
+  "actions": [
+    {
+      "important": true,
+      "date": {
+        "fr": "21 et 22 juin 2025",
+        "ar": "21 و22 جوان 2025",
+        "en": "21 and 22 June 2025"
+      },
+      "title": "DigiCamp",
+      "text": {
+        "fr": "Un bootcamp de deux jours de formation au marketing digital et à la création de contenu, conclu par une compétition devant un jury.",
+        "ar": "معسكر تكويني على مدى يومين في التسويق الرقمي وصناعة المحتوى، اختُتم بمسابقة أمام لجنة تحكيم.",
+        "en": "A two-day training bootcamp on digital marketing and content creation, ending with a competition before a jury."
+      },
+      "photos": [
+        {
+          "file": "digicamp-participants-raise-fists-with-prizes.jpg",
+          "pos": "50% 52%",
+          "alt": {
+            "fr": "Quatre jeunes du DigiCamp lèvent le poing, leurs cadeaux en main, entourés de quatre femmes",
+            "ar": "أربعة شبان من DigiCamp يرفعون قبضاتهم وهم يحملون هداياهم، وإلى جانبهم أربع نساء",
+            "en": "Four young people at DigiCamp raise their fists, holding their gifts, with four women beside them"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "JCI Kairouan",
+            "ar": "JCI القيروان",
+            "en": "JCI Kairouan"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "title": "Junior Canva",
+      "text": {
+        "fr": "Des enfants qui apprennent à créer avec Canva.",
+        "ar": "أطفال يتعلّمون الإبداع باستعمال Canva.",
+        "en": "Children learning to create with Canva."
+      },
+      "photos": [
+        {
+          "file": "children-working-laptops-around-tables-library.jpg",
+          "alt": {
+            "fr": "Des enfants travaillent sur des ordinateurs portables dans une bibliothèque, aidés par des bénévoles",
+            "ar": "أطفال يعملون على حواسيب محمولة في مكتبة بمساعدة متطوّعين",
+            "en": "Children working on laptops around tables in a library, helped by volunteers"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "title": {
+        "fr": "Motivation des bacheliers",
+        "ar": "تحفيز تلاميذ الباكالوريا",
+        "en": "Motivating baccalaureate students"
+      },
+      "text": {
+        "fr": "Motivation et gestion du stress pendant les révisions.",
+        "ar": "التحفيز والتحكّم في التوتّر خلال فترة المراجعة.",
+        "en": "Motivation and stress management during revision."
+      },
+      "photos": [
+        {
+          "file": "group-students-around-jci-flag-library.jpg",
+          "alt": {
+            "fr": "Un groupe d’élèves autour d’un drapeau JCI dans une bibliothèque",
+            "ar": "مجموعة من التلاميذ حول علم JCI في مكتبة",
+            "en": "Group of students around a JCI flag in a library"
+          }
+        }
+      ]
+    }
+  ]
+}

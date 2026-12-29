@@ -1,0 +1,795 @@
+{
+  "year": 2027,
+  "planned": true,
+  "summary": {
+    "fr": "Programme provisionnel : les dates peuvent encore changer.",
+    "ar": "برنامج أولي: قد تتغيّر التواريخ.",
+    "en": "Provisional programme: dates may still change."
+  },
+  "stats": [
+    {
+      "value": "8",
+      "label": {
+        "fr": "actions prévues",
+        "ar": "أعمال مبرمجة",
+        "en": "actions planned"
+      }
+    },
+    {
+      "value": "9",
+      "label": {
+        "fr": "formations prévues",
+        "ar": "دورات تكوينية مبرمجة",
+        "en": "training sessions planned"
+      }
+    },
+    {
+      "value": "6",
+      "label": {
+        "fr": "rencontres entre membres",
+        "ar": "لقاءات بين الأعضاء",
+        "en": "members’ gatherings"
+      }
+    }
+  ],
+  "cover": {
+    "file": "group-photo-about-thirty-people-meeting.jpg",
+    "alt": {
+      "fr": "Photo de groupe d’une trentaine de personnes dans une salle de réunion, dont quatre assises à une table au premier plan",
+      "ar": "صورة جماعية لنحو ثلاثين شخصًا في قاعة اجتماعات، أربعة منهم جالسون إلى طاولة في الأمام",
+      "en": "Group photo of about thirty people in a meeting room, four of them seated at a table in front"
+    },
+    "pos": "50% 60%"
+  },
+  "actionsTitle": {
+    "fr": "Les actions prévues en 2027",
+    "ar": "الأعمال المبرمجة لسنة 2027",
+    "en": "All the actions of 2027"
+  },
+  "actions": [
+    {
+      "date": {
+        "fr": "Mars, 27 Ramadan",
+        "ar": "مارس، 27 رمضان",
+        "en": "March, 27 Ramadan"
+      },
+      "title": "المعمورة زمان 2",
+      "text": {
+        "fr": "Un festival qui fait revivre la Maamoura d’autrefois pour la nuit du 27 Ramadan, avec des stands pour les commerçants et les artisans et un spectacle de issawiya.",
+        "ar": "مهرجان يعيد إحياء المعمورة القديمة ليلة 27 رمضان، مع أجنحة للتجّار والحرفيين وعرض عيساوية.",
+        "en": "A festival that brings the old Maamoura back to life for the night of 27 Ramadan, with stalls for traders and craftspeople and an Issawiya show."
+      },
+      "photos": [
+        {
+          "file": "musicians-white-drums-seated-front-woven.jpg",
+          "alt": {
+            "fr": "Des musiciens en blanc avec des percussions, assis devant une tenture rouge tissée",
+            "ar": "موسيقيون باللباس الأبيض مع آلات إيقاع أمام نسيج أحمر",
+            "en": "Musicians in white with drums, seated in front of a woven red hanging"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Exemple : première édition, 2024",
+        "ar": "مثال: الدورة الأولى، 2024",
+        "en": "Example: first edition, 2024"
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les citoyens et les visiteurs",
+            "ar": "المواطنون والزوّار",
+            "en": "Residents and visitors"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "Des artisans, la municipalité",
+            "ar": "حرفيون، البلدية",
+            "en": "Craftspeople, the municipality"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Un patrimoine local mis en valeur et des clients pour les petits commerçants.",
+            "ar": "تثمين التراث المحلي وحرفاء جدد لصغار التجّار.",
+            "en": "Local heritage in the spotlight, and customers for small traders."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Avril",
+        "ar": "أفريل",
+        "en": "April"
+      },
+      "title": "Junior Canva 2",
+      "text": {
+        "fr": "Les enfants apprennent à créer avec Canva, puis participent à un concours d’histoires numériques. Les parents ont une journée de sensibilisation aux outils de l’IA.",
+        "ar": "يتعلّم الأطفال الإبداع باستعمال Canva ثم يشاركون في مسابقة للقصص الرقمية. وللأولياء يوم توعوي حول أدوات الذكاء الاصطناعي.",
+        "en": "Children learn to create with Canva, then compete with their own digital stories. Parents have an awareness day on using AI tools."
+      },
+      "photos": [
+        {
+          "file": "children-working-laptops-around-tables-library.jpg",
+          "alt": {
+            "fr": "Des enfants travaillent sur des ordinateurs portables dans une bibliothèque, aidés par des bénévoles",
+            "ar": "أطفال يعملون على حواسيب محمولة في مكتبة بمساعدة متطوّعين",
+            "en": "Children working on laptops around tables in a library, helped by volunteers"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Exemple : première édition, 2025",
+        "ar": "مثال: الدورة الأولى، 2025",
+        "en": "Example: first edition, 2025"
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les enfants de moins de 12 ans et leurs parents",
+            "ar": "الأطفال دون 12 سنة وأولياؤهم",
+            "en": "Children under 12 and their parents"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "La bibliothèque publique de Maamoura",
+            "ar": "المكتبة العمومية بالمعمورة",
+            "en": "Maamoura public library"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Des enfants et des parents qui utilisent mieux les outils numériques.",
+            "ar": "أطفال وأولياء يحسنون استعمال الأدوات الرقمية.",
+            "en": "Children and parents who use digital tools better."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Mai",
+        "ar": "ماي",
+        "en": "May"
+      },
+      "title": {
+        "fr": "Motivation des bacheliers 3",
+        "ar": "تحفيز تلاميذ الباكالوريا 3",
+        "en": "Motivating baccalaureate students 3"
+      },
+      "text": {
+        "fr": "Une formation pendant la période de révision sur la motivation, la gestion du temps et la gestion du stress.",
+        "ar": "دورة تكوينية في فترة المراجعة حول التحفيز وإدارة الوقت والتحكّم في التوتّر.",
+        "en": "A training session during revision time on motivation, managing time and handling stress."
+      },
+      "photos": [
+        {
+          "file": "group-students-around-jci-flag-library.jpg",
+          "alt": {
+            "fr": "Un groupe d’élèves autour d’un drapeau JCI dans une bibliothèque",
+            "ar": "مجموعة من التلاميذ حول علم JCI في مكتبة",
+            "en": "Group of students around a JCI flag in a library"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Exemple : deuxième édition, 2025",
+        "ar": "مثال: الدورة الثانية، 2025",
+        "en": "Example: second edition, 2025"
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les bacheliers",
+            "ar": "تلاميذ الباكالوريا",
+            "en": "Baccalaureate students"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "Une école privée",
+            "ar": "مدرسة خاصة",
+            "en": "A private school"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Des élèves plus sereins et mieux organisés le jour de l’examen.",
+            "ar": "تلاميذ أكثر هدوءًا وتنظيمًا يوم الامتحان.",
+            "en": "Students who go into the exam calmer and better organised."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Juillet",
+        "ar": "جويلية",
+        "en": "July"
+      },
+      "title": {
+        "fr": "Réhabilitation de la bibliothèque publique",
+        "ar": "تهيئة المكتبة العمومية",
+        "en": "Renovating the public library"
+      },
+      "text": {
+        "fr": "Un atelier participatif pour améliorer l’espace enfants de la bibliothèque publique de Maamoura et créer un espace préscolaire au rez-de-chaussée.",
+        "ar": "ورشة تشاركية لتحسين فضاء الأطفال بالمكتبة العمومية بالمعمورة وإحداث فضاء لما قبل المدرسة بالطابق الأرضي.",
+        "en": "A hands-on workshop to improve the children’s area of the Maamoura public library and create a preschool space on the ground floor."
+      },
+      "photos": [
+        {
+          "file": "illustration-volunteers-fitting-out-childrens-library.jpg",
+          "alt": {
+            "fr": "Illustration de bénévoles qui aménagent une bibliothèque pour enfants",
+            "ar": "صورة توضيحية لمتطوّعين يهيّئون مكتبة للأطفال",
+            "en": "Illustration of volunteers fitting out a children’s library"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Illustration générée par IA. L’action n’a pas encore eu lieu.",
+        "ar": "صورة توضيحية مولّدة بالذكاء الاصطناعي. لم يُنجز النشاط بعد.",
+        "en": "Illustration generated with AI. The action has not taken place yet."
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les enfants scolarisés et préscolaires",
+            "ar": "أطفال المدارس وما قبل المدرسة",
+            "en": "Schoolchildren and preschoolers"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "La bibliothèque publique de Maamoura",
+            "ar": "المكتبة العمومية بالمعمورة",
+            "en": "Maamoura public library"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Un lieu de lecture adapté, sûr et accueillant.",
+            "ar": "فضاء مطالعة ملائم وآمن ومرحّب.",
+            "en": "A safe, suitable and welcoming place to read."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Septembre, avant la rentrée scolaire",
+        "ar": "سبتمبر، قبل العودة المدرسية",
+        "en": "September, before the new school year"
+      },
+      "title": "متعاونين كلنا ناجحين 5",
+      "text": {
+        "fr": "Nous collectons des fournitures scolaires et les remettons à des familles dans le besoin avant la rentrée.",
+        "ar": "نجمع الأدوات المدرسية ونسلّمها إلى العائلات المحتاجة قبل العودة المدرسية.",
+        "en": "We collect school supplies and give them to families in need before the first day of school."
+      },
+      "photos": [
+        {
+          "file": "four-volunteers-jci-maamoura-collection-stand.jpg",
+          "alt": {
+            "fr": "Quatre bénévoles à un stand de collecte de JCI Maamoura",
+            "ar": "أربعة متطوّعين في نقطة تجميع تابعة لـ JCI المعمورة",
+            "en": "Four volunteers at a JCI Maamoura collection stand"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Exemple : quatrième édition, 2024",
+        "ar": "مثال: الدورة الرابعة، 2024",
+        "en": "Example: fourth edition, 2024"
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les familles dans le besoin",
+            "ar": "العائلات المحتاجة",
+            "en": "Families in need"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "La municipalité, des librairies",
+            "ar": "البلدية، المكتبات التجارية",
+            "en": "The municipality, bookshops"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Des enfants qui commencent l’année avec le nécessaire.",
+            "ar": "أطفال يبدؤون السنة بكل ما يلزمهم.",
+            "en": "Children who start the year with what they need."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Novembre",
+        "ar": "نوفمبر",
+        "en": "November"
+      },
+      "title": {
+        "fr": "Festival d’olive",
+        "ar": "مهرجان الزيتون",
+        "en": "Olive Festival"
+      },
+      "text": {
+        "fr": "Des visites guidées des oliveraies et des huileries locales pour des visiteurs tunisiens et étrangers.",
+        "ar": "زيارات مؤطّرة لغابات الزيتون والمعاصر المحلية لزوّار من تونس وخارجها.",
+        "en": "Guided visits to olive groves and local oil mills for visitors from Tunisia and abroad."
+      },
+      "photos": [
+        {
+          "file": "illustration-guide-speaking-visitors-olive-grove.jpg",
+          "alt": {
+            "fr": "Illustration d’un guide qui parle à des visiteurs dans une oliveraie",
+            "ar": "صورة توضيحية لمرشد يتحدّث إلى زوّار في غابة زيتون",
+            "en": "Illustration of a guide speaking to visitors in an olive grove"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Illustration générée par IA. L’action n’a pas encore eu lieu.",
+        "ar": "صورة توضيحية مولّدة بالذكاء الاصطناعي. لم يُنجز النشاط بعد.",
+        "en": "Illustration generated with AI. The action has not taken place yet."
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les visiteurs locaux et étrangers",
+            "ar": "زوّار محليون وأجانب",
+            "en": "Local and foreign visitors"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "Des producteurs d’huile, des propriétaires d’huileries, des associations locales",
+            "ar": "منتجو الزيت، أصحاب المعاصر، جمعيات محلية",
+            "en": "Oil producers, mill owners, local associations"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Le patrimoine oléicole de Maamoura, découvert sur place.",
+            "ar": "تراث الزيتون بالمعمورة، يُكتشف في مكانه.",
+            "en": "Maamoura’s olive heritage, discovered where it is made."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Toute l’année",
+        "ar": "على مدار السنة",
+        "en": "All year round"
+      },
+      "title": {
+        "fr": "Foundou el Maamoura",
+        "ar": "فوندو المعمورة",
+        "en": "Foundou el Maamoura"
+      },
+      "text": {
+        "fr": "De courtes vidéos sur le patrimoine historique, culturel et local de Maamoura, tournées avec celles et ceux qui le font vivre.",
+        "ar": "فيديوهات قصيرة عن التراث التاريخي والثقافي والمحلي للمعمورة، مع من يحافظون عليه.",
+        "en": "Short videos on the historic, cultural and local heritage of Maamoura, filmed with the people who keep it alive."
+      },
+      "photos": [
+        {
+          "file": "presenter-interviews-older-woman-sorting-green.jpg",
+          "alt": {
+            "fr": "Une présentatrice interviewe une femme âgée qui trie des feuilles vertes",
+            "ar": "مقدّمة تحاور امرأة مسنّة تفرز أوراقًا خضراء",
+            "en": "A presenter interviews an older woman sorting green leaves"
+          },
+          "pos": "50% 25%"
+        },
+        {
+          "file": "woman-speaks-into-microphone-beside-clay.jpg",
+          "alt": {
+            "fr": "Une femme parle au micro à côté de poteries",
+            "ar": "امرأة تتحدّث في الميكروفون بجانب أوانٍ فخّارية",
+            "en": "A woman speaks into a microphone beside clay pots"
+          },
+          "pos": "50% 20%"
+        },
+        {
+          "file": "woman-shop-answers-questions-behind-basket.jpg",
+          "alt": {
+            "fr": "Dans une boutique, une femme répond aux questions derrière un panier de pains garnis",
+            "ar": "امرأة في محل تجيب عن الأسئلة أمام سلة من الخبز المحشو",
+            "en": "A woman in a shop answers questions behind a basket of filled breads"
+          },
+          "pos": "50% 30%"
+        }
+      ],
+      "caption": {
+        "fr": "Tourné en 2026",
+        "ar": "صُوّر في 2026",
+        "en": "Filmed in 2026"
+      },
+      "logo": {
+        "file": "foundou-el-maamoura-logo.png",
+        "alt": {
+          "fr": "Logo de Foundou el Maamoura",
+          "ar": "شعار فوندو المعمورة",
+          "en": "Foundou el Maamoura logo"
+        }
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Tous les Tunisiens",
+            "ar": "كل التونسيين",
+            "en": "All Tunisians"
+          }
+        },
+        {
+          "label": {
+            "fr": "Partenaires prévus",
+            "ar": "الشركاء المتوقّعون",
+            "en": "Planned partners"
+          },
+          "value": {
+            "fr": "Des artisans, des boutiques",
+            "ar": "حرفيون، محلات",
+            "en": "Craftspeople, shops"
+          }
+        },
+        {
+          "label": {
+            "fr": "Ce que l’action apporte",
+            "ar": "القيمة المضافة",
+            "en": "What it brings"
+          },
+          "value": {
+            "fr": "Un patrimoine local mis en valeur et des petits commerçants mieux connus.",
+            "ar": "تثمين التراث المحلي والتعريف بصغار التجّار.",
+            "en": "Local heritage in the spotlight, and small traders who become better known."
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Janvier et décembre",
+        "ar": "جانفي وديسمبر",
+        "en": "January and December"
+      },
+      "title": {
+        "fr": "Site web JCI Maamoura",
+        "ar": "موقع JCI المعمورة",
+        "en": "JCI Maamoura website"
+      },
+      "text": {
+        "fr": "Nous mettons ce site à jour au début et à la fin de l’année, pour que partenaires, sponsors et visiteurs suivent nos actions.",
+        "ar": "نحيّن هذا الموقع في بداية السنة ونهايتها حتى يتابع الشركاء والرعاة والزوار أعمالنا.",
+        "en": "We update this website at the start and the end of the year, so that partners, sponsors and visitors can follow our actions."
+      },
+      "photos": [
+        {
+          "file": "home-page-2024-jci-maamoura-website.jpg",
+          "alt": {
+            "fr": "Page d’accueil du site JCI Maamoura de 2024, avec une photo de groupe",
+            "ar": "الصفحة الرئيسية لموقع JCI المعمورة سنة 2024 مع صورة جماعية",
+            "en": "Home page of the 2024 JCI Maamoura website, with a group photo"
+          }
+        }
+      ],
+      "caption": {
+        "fr": "Notre site web en 2024",
+        "ar": "موقعنا في 2024",
+        "en": "Our website in 2024"
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Pour qui",
+            "ar": "لمن",
+            "en": "For whom"
+          },
+          "value": {
+            "fr": "Les partenaires, les sponsors, les visiteurs",
+            "ar": "الشركاء والرعاة والزوار",
+            "en": "Partners, sponsors, visitors"
+          }
+        }
+      ]
+    }
+  ],
+  "trainingsTitle": {
+    "fr": "Nos formations",
+    "ar": "دوراتنا التكوينية",
+    "en": "Our training"
+  },
+  "plannedTrainings": [
+    {
+      "title": {
+        "fr": "ABC de la JCI",
+        "ar": "أساسيات JCI",
+        "en": "The ABC of JCI"
+      },
+      "when": {
+        "fr": "Janvier",
+        "ar": "جانفي",
+        "en": "January"
+      }
+    },
+    {
+      "title": {
+        "fr": "Gestion de projet",
+        "ar": "إدارة المشاريع",
+        "en": "Project management"
+      },
+      "when": {
+        "fr": "Février",
+        "ar": "فيفري",
+        "en": "February"
+      }
+    },
+    {
+      "title": {
+        "fr": "Techniques de présentation",
+        "ar": "تقنيات العرض والتقديم",
+        "en": "Presentation techniques"
+      },
+      "when": {
+        "fr": "Avril",
+        "ar": "أفريل",
+        "en": "April"
+      }
+    },
+    {
+      "title": {
+        "fr": "Formation de formateurs (TOT)",
+        "ar": "تكوين المكوّنين (TOT)",
+        "en": "Training of trainers (TOT)"
+      },
+      "when": {
+        "fr": "Mai",
+        "ar": "ماي",
+        "en": "May"
+      }
+    },
+    {
+      "title": {
+        "fr": "Réussir un entretien d’embauche",
+        "ar": "النجاح في مقابلة عمل",
+        "en": "Succeeding in a job interview"
+      },
+      "when": {
+        "fr": "Juin",
+        "ar": "جوان",
+        "en": "June"
+      }
+    },
+    {
+      "title": "JCI Discover",
+      "when": {
+        "fr": "Août",
+        "ar": "أوت",
+        "en": "August"
+      }
+    },
+    {
+      "title": {
+        "fr": "Financement des projets",
+        "ar": "تمويل المشاريع",
+        "en": "Project funding"
+      },
+      "when": {
+        "fr": "Septembre",
+        "ar": "سبتمبر",
+        "en": "September"
+      }
+    },
+    {
+      "title": {
+        "fr": "IA et productivité",
+        "ar": "الذكاء الاصطناعي والإنتاجية",
+        "en": "AI and productivity"
+      },
+      "when": {
+        "fr": "Octobre",
+        "ar": "أكتوبر",
+        "en": "October"
+      }
+    },
+    {
+      "title": "JCI Explore",
+      "when": {
+        "fr": "Novembre",
+        "ar": "نوفمبر",
+        "en": "November"
+      }
+    }
+  ],
+  "plannedMeetups": [
+    {
+      "title": {
+        "fr": "Rencontre de Ramadan",
+        "ar": "لقاء رمضاني",
+        "en": "Ramadan gathering"
+      },
+      "when": {
+        "fr": "Février",
+        "ar": "فيفري",
+        "en": "February"
+      }
+    },
+    {
+      "title": {
+        "fr": "Excursion à Zaghouan",
+        "ar": "رحلة إلى زغوان",
+        "en": "Trip to Zaghouan"
+      },
+      "when": {
+        "fr": "Mars",
+        "ar": "مارس",
+        "en": "March"
+      }
+    },
+    {
+      "title": {
+        "fr": "Soirées à la plage",
+        "ar": "سهرات على الشاطئ",
+        "en": "Evenings at the beach"
+      },
+      "when": {
+        "fr": "Juin",
+        "ar": "جوان",
+        "en": "June"
+      }
+    },
+    {
+      "title": {
+        "fr": "Excursion en bateau pirate",
+        "ar": "رحلة على متن سفينة القراصنة",
+        "en": "Pirate boat trip"
+      },
+      "when": {
+        "fr": "Juillet",
+        "ar": "جويلية",
+        "en": "July"
+      }
+    },
+    {
+      "title": {
+        "fr": "Anniversaire de la chambre",
+        "ar": "ذكرى تأسيس الغرفة",
+        "en": "Anniversary of our local organisation"
+      },
+      "when": {
+        "fr": "Août",
+        "ar": "أوت",
+        "en": "August"
+      }
+    },
+    {
+      "title": {
+        "fr": "Visite de l’événement JCC",
+        "ar": "زيارة تظاهرة JCC",
+        "en": "Visit to the JCC event"
+      },
+      "when": {
+        "fr": "Décembre",
+        "ar": "ديسمبر",
+        "en": "December"
+      }
+    }
+  ],
+  "plannedTitles": [
+    {
+      "fr": "Nos formations",
+      "ar": "دوراتنا التكوينية",
+      "en": "Our training"
+    },
+    {
+      "fr": "Rencontres entre membres",
+      "ar": "لقاءات الأعضاء",
+      "en": "Members’ gatherings"
+    }
+  ]
+}

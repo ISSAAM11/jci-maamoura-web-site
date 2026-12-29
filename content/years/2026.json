@@ -1,0 +1,119 @@
+{
+  "year": 2026,
+  "summary": {
+    "fr": "Foundou el Maamoura, et une initiative régionale avec les JCI du gouvernorat de Nabeul.",
+    "ar": "فوندو المعمورة، ومبادرة جهوية مع غرف JCI بولاية نابل.",
+    "en": "Foundou el Maamoura, and a regional initiative with the JCI organisations of the Governorate of Nabeul."
+  },
+  "cover": {
+    "file": "presenter-interviews-older-woman-sorting-green.jpg",
+    "alt": {
+      "fr": "Une présentatrice interviewe une femme âgée qui trie des feuilles vertes",
+      "ar": "مقدّمة تحاور امرأة مسنّة تفرز أوراقًا خضراء",
+      "en": "A presenter interviews an older woman sorting green leaves"
+    },
+    "pos": "50% 25%"
+  },
+  "actionsTitle": {
+    "fr": "Toutes les actions de 2026",
+    "ar": "كل أعمال سنة 2026",
+    "en": "All the actions of 2026"
+  },
+  "actions": [
+    {
+      "date": "2026",
+      "title": {
+        "fr": "Foundou el Maamoura",
+        "ar": "فوندو المعمورة",
+        "en": "Foundou el Maamoura"
+      },
+      "text": {
+        "fr": "De courtes vidéos sur le patrimoine historique, culturel et local de Maamoura, tournées avec celles et ceux qui le font vivre.",
+        "ar": "فيديوهات قصيرة عن التراث التاريخي والثقافي والمحلي للمعمورة، مع من يحافظون عليه.",
+        "en": "Short videos on the historic, cultural and local heritage of Maamoura, filmed with the people who keep it alive."
+      },
+      "photos": [
+        {
+          "file": "presenter-interviews-older-woman-sorting-green.jpg",
+          "alt": {
+            "fr": "Une présentatrice interviewe une femme âgée qui trie des feuilles vertes",
+            "ar": "مقدّمة تحاور امرأة مسنّة تفرز أوراقًا خضراء",
+            "en": "A presenter interviews an older woman sorting green leaves"
+          },
+          "pos": "50% 25%"
+        },
+        {
+          "file": "woman-speaks-into-microphone-beside-clay.jpg",
+          "alt": {
+            "fr": "Une femme parle au micro à côté de poteries",
+            "ar": "امرأة تتحدّث في الميكروفون بجانب أوانٍ فخّارية",
+            "en": "A woman speaks into a microphone beside clay pots"
+          },
+          "pos": "50% 20%"
+        },
+        {
+          "file": "woman-shop-answers-questions-behind-basket.jpg",
+          "alt": {
+            "fr": "Dans une boutique, une femme répond aux questions derrière un panier de pains garnis",
+            "ar": "امرأة في محل تجيب عن الأسئلة أمام سلة من الخبز المحشو",
+            "en": "A woman in a shop answers questions behind a basket of filled breads"
+          },
+          "pos": "50% 30%"
+        }
+      ],
+      "logo": {
+        "file": "foundou-el-maamoura-logo.png",
+        "alt": {
+          "fr": "Logo de Foundou el Maamoura",
+          "ar": "شعار فوندو المعمورة",
+          "en": "Foundou el Maamoura logo"
+        }
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Résultats en 2026",
+            "ar": "النتائج في 2026",
+            "en": "Results in 2026"
+          },
+          "value": {
+            "fr": "1 500 000 vues et 20 vidéos",
+            "ar": "1,500,000 مشاهدة و20 فيديو",
+            "en": "1,500,000 views and 20 videos"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "20 novembre 2026",
+        "ar": "20 نوفمبر 2026",
+        "en": "20 November 2026"
+      },
+      "title": {
+        "fr": "Initiative régionale de Nabeul",
+        "ar": "المبادرة الجهوية بنابل",
+        "en": "Nabeul regional initiative"
+      },
+      "text": {
+        "fr": "Le 20 novembre, nous avons participé à une initiative régionale avec d’autres organisations JCI du gouvernorat de Nabeul. Thème national : « La Tunisie, capitale du tourisme arabe : Héritage, Affaires et Découverte ».",
+        "ar": "يوم 20 نوفمبر شاركنا مع منظمات JCI أخرى من ولاية نابل في مبادرة جهوية. المحور الوطني: «تونس عاصمة السياحة العربية: التراث والأعمال والاكتشاف».",
+        "en": "On 20 November we joined other JCI organisations of the Nabeul Governorate in a regional initiative. The national theme was “Tunisia, capital of Arab tourism: Heritage, Business and Discovery”."
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "Les organisations JCI du gouvernorat de Nabeul",
+            "ar": "غرف JCI بولاية نابل",
+            "en": "JCI organisations of the Nabeul Governorate"
+          }
+        }
+      ]
+    }
+  ]
+}

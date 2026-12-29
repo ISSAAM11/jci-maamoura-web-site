@@ -1,0 +1,1410 @@
+{
+  "year": 2020,
+  "summary": {
+    "fr": "Création de JCI Maamoura.",
+    "ar": "تأسيس JCI المعمورة.",
+    "en": "JCI Maamoura is founded."
+  },
+  "stats": [
+    {
+      "value": "10",
+      "label": {
+        "fr": "actions",
+        "ar": "أعمال",
+        "en": "actions"
+      }
+    },
+    {
+      "value": "14",
+      "label": {
+        "fr": "formations",
+        "ar": "دورة تكوينية",
+        "en": "training sessions"
+      }
+    },
+    {
+      "value": "6",
+      "label": {
+        "fr": "rencontres entre membres",
+        "ar": "لقاءات بين الأعضاء",
+        "en": "members’ gatherings"
+      }
+    },
+    {
+      "value": "463",
+      "label": {
+        "fr": "présences aux formations",
+        "ar": "حضورًا في الدورات التكوينية",
+        "en": "training attendances"
+      }
+    }
+  ],
+  "cover": {
+    "file": "members-guests-gathered-stage-founding-assembly.jpg",
+    "alt": {
+      "fr": "Membres et invités réunis sur scène lors de l’assemblée constitutive",
+      "ar": "الأعضاء والضيوف على الركح خلال الجلسة التأسيسية",
+      "en": "Members and guests gathered on stage at the founding assembly"
+    }
+  },
+  "actionsTitle": {
+    "fr": "Toutes les actions de 2020",
+    "ar": "كل أعمال سنة 2020",
+    "en": "All the actions of 2020"
+  },
+  "actions": [
+    {
+      "date": {
+        "fr": "Mars 2020",
+        "ar": "مارس 2020",
+        "en": "March 2020"
+      },
+      "title": {
+        "fr": "Sensibilisation au Covid-19",
+        "ar": "حملة توعوية حول فيروس كورونا",
+        "en": "Covid-19 awareness campaign"
+      },
+      "text": {
+        "fr": "Nous avons posé dans tout Maamoura des affiches expliquant les gestes de protection.",
+        "ar": "علّقنا في كامل المعمورة معلّقات تشرح سبل الوقاية.",
+        "en": "We put up posters across Maamoura explaining how to stay protected."
+      },
+      "photos": [
+        {
+          "file": "two-volunteers-put-up-prevention-poster.jpg",
+          "alt": {
+            "fr": "Deux bénévoles posent une affiche de prévention sur un mur",
+            "ar": "متطوعان يعلّقان ملصقًا للوقاية على حائط",
+            "en": "Two volunteers put up a prevention poster on a wall"
+          }
+        },
+        {
+          "file": "three-volunteers-hold-prevention-poster-night.jpg",
+          "alt": {
+            "fr": "Trois bénévoles tiennent une affiche de prévention, le soir",
+            "ar": "ثلاثة متطوعين يحملون ملصقًا للوقاية ليلًا",
+            "en": "Three volunteers hold a prevention poster at night"
+          }
+        },
+        {
+          "file": "municipal-poster-asking-residents-disinfect-rubbish.jpg",
+          "alt": {
+            "fr": "Affiche de la municipalité invitant à désinfecter les sacs-poubelle",
+            "ar": "ملصق البلدية يدعو إلى تعقيم أكياس النفايات",
+            "en": "Municipal poster asking residents to disinfect rubbish bags"
+          },
+          "poster": "#A9EADB"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La municipalité de Maamoura",
+            "ar": "بلدية المعمورة",
+            "en": "The municipality of Maamoura"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Mars et avril 2020",
+        "ar": "مارس وأفريل 2020",
+        "en": "March and April 2020"
+      },
+      "title": {
+        "fr": "Centre d’appel Covid-19",
+        "ar": "مركز نداء كوفيد-19",
+        "en": "Covid-19 call centre"
+      },
+      "text": {
+        "fr": "Des bénévoles ont informé les habitants par téléphone et en ligne, diffusé un autotest et distribué chaque jour des masques gratuits.",
+        "ar": "قام متطوعون بتوعية المواطنين عبر الهاتف والإنترنت، ونشروا استمارة اختبار ذاتي ووزّعوا كمامات مجانية يوميًا.",
+        "en": "Volunteers informed residents by phone and online, shared a self-test form and handed out free masks every day."
+      },
+      "photos": [
+        {
+          "file": "volunteer-answers-call-beside-laptop.jpg",
+          "alt": {
+            "fr": "Une bénévole au téléphone devant un ordinateur portable",
+            "ar": "متطوعة ترد على مكالمة أمام حاسوب محمول",
+            "en": "A volunteer answers a call beside a laptop"
+          }
+        },
+        {
+          "file": "two-young-men-talk-street-one.jpg",
+          "alt": {
+            "fr": "Deux jeunes hommes discutent dans la rue, l’un masqué avec une tablette",
+            "ar": "شابان يتحدثان في الشارع، أحدهما بكمامة ولوحة رقمية",
+            "en": "Two young men talk in the street, one masked and holding a tablet"
+          }
+        },
+        {
+          "file": "covid-19-self-test-form-tablet.jpg",
+          "alt": {
+            "fr": "Le formulaire d’autotest Covid-19 sur une tablette",
+            "ar": "استمارة الاختبار الذاتي لكوفيد-19 على لوحة رقمية",
+            "en": "The Covid-19 self-test form on a tablet"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La municipalité de Maamoura",
+            "ar": "بلدية المعمورة",
+            "en": "The municipality of Maamoura"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Avril, mai et octobre 2020",
+        "ar": "أفريل وماي وأكتوبر 2020",
+        "en": "April, May and October 2020"
+      },
+      "title": {
+        "fr": "Formation en bureautique",
+        "ar": "دورة تكوينية في الإعلامية المكتبية",
+        "en": "Office software training"
+      },
+      "text": {
+        "fr": "Les agents municipaux ont suivi 21 heures de formation à l’informatique, à la messagerie et à Word, puis à Excel à partir d’octobre.",
+        "ar": "تلقّى أعوان البلدية 21 ساعة من التكوين في استعمال الحاسوب والبريد الإلكتروني وWord، ثم في Excel بداية من أكتوبر.",
+        "en": "Municipal staff trained for 21 hours in computer use, email and Word, then in Excel from October."
+      },
+      "photos": [
+        {
+          "file": "trainer-helps-municipal-staff-laptops.jpg",
+          "alt": {
+            "fr": "Une formatrice aide des agents municipaux sur leurs ordinateurs",
+            "ar": "مكوّنة تساعد أعوان البلدية على حواسيبهم",
+            "en": "A trainer helps municipal staff at their laptops"
+          }
+        },
+        {
+          "file": "municipal-staff-laptops-around-tables-facing.jpg",
+          "alt": {
+            "fr": "Des agents municipaux devant des ordinateurs, face à deux formateurs",
+            "ar": "أعوان البلدية أمام حواسيبهم وفي مواجهتهم مكوّنان",
+            "en": "Municipal staff with laptops around tables, facing two trainers"
+          }
+        },
+        {
+          "file": "participant-writes-document-laptop.jpg",
+          "alt": {
+            "fr": "Une participante rédige un document sur un ordinateur",
+            "ar": "مشاركة تكتب وثيقة على الحاسوب",
+            "en": "A participant writes a document on a laptop"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La municipalité, l’école privée ELVI",
+            "ar": "البلدية، المدرسة الخاصة ELVI",
+            "en": "The municipality, ELVI private school"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "21 juin 2020",
+        "ar": "21 جوان 2020",
+        "en": "21 June 2020"
+      },
+      "title": {
+        "fr": "Nettoyage de la plage",
+        "ar": "حملة نظافة الشاطئ",
+        "en": "Beach clean-up"
+      },
+      "text": {
+        "fr": "Nous avons nettoyé la plage de Maamoura avec les associations locales.",
+        "ar": "نظّفنا شاطئ المعمورة مع الجمعيات المحلية.",
+        "en": "We cleaned the beach of Maamoura together with local associations."
+      },
+      "photos": [
+        {
+          "file": "volunteers-fill-blue-bags-litter-beach.jpg",
+          "alt": {
+            "fr": "Des bénévoles remplissent des sacs bleus de déchets sur la plage",
+            "ar": "متطوعون يملؤون أكياسًا زرقاء بالنفايات على الشاطئ",
+            "en": "Volunteers fill blue bags with litter on the beach"
+          }
+        },
+        {
+          "file": "volunteers-spread-along-shore-collect-litter.jpg",
+          "alt": {
+            "fr": "Des bénévoles répartis sur le rivage ramassent les déchets",
+            "ar": "متطوعون على طول الشاطئ يجمعون النفايات",
+            "en": "Volunteers spread along the shore to collect litter"
+          }
+        },
+        {
+          "file": "three-men-rubbish-bags-beach.jpg",
+          "alt": {
+            "fr": "Trois hommes avec des sacs-poubelle sur la plage",
+            "ar": "ثلاثة رجال يحملون أكياس قمامة على الشاطئ",
+            "en": "Three men with rubbish bags on the beach"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La société civile, la municipalité",
+            "ar": "المجتمع المدني، البلدية",
+            "en": "Local associations, the municipality"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "6 et 13 août 2020",
+        "ar": "6 و13 أوت 2020",
+        "en": "6 and 13 August 2020"
+      },
+      "title": {
+        "fr": "Séances de travail avec le conseil municipal",
+        "ar": "جلسات عمل مع المجلس البلدي",
+        "en": "Work sessions with the municipal council"
+      },
+      "text": {
+        "fr": "À la mairie, nous avons défini des projets communs, étudié leur faisabilité et préparé un partenariat avec la municipalité.",
+        "ar": "في قصر البلدية، حددنا مشاريع مشتركة ودرسنا إمكانية إنجازها وأعددنا لشراكة مع البلدية.",
+        "en": "At the town hall, we agreed on joint projects, checked that they were feasible and prepared a partnership with the municipality."
+      },
+      "photos": [
+        {
+          "file": "members-councillors-around-table-town-hall.jpg",
+          "alt": {
+            "fr": "Membres et conseillers municipaux autour de la table, à la mairie",
+            "ar": "أعضاء ومستشارون بلديون حول الطاولة في قصر البلدية",
+            "en": "Members and councillors around the table at the town hall"
+          }
+        },
+        {
+          "file": "four-members-listen-take-notes-during.jpg",
+          "alt": {
+            "fr": "Quatre membres écoutent et prennent des notes pendant la réunion",
+            "ar": "أربعة أعضاء يستمعون ويدوّنون الملاحظات خلال الاجتماع",
+            "en": "Four members listen and take notes during the meeting"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La municipalité de Maamoura",
+            "ar": "بلدية المعمورة",
+            "en": "The municipality of Maamoura"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "30 août 2020",
+        "ar": "30 أوت 2020",
+        "en": "30 August 2020"
+      },
+      "title": {
+        "fr": "Assemblée générale constitutive",
+        "ar": "الجلسة العامة التأسيسية",
+        "en": "Founding general assembly"
+      },
+      "text": {
+        "fr": "JCI Maamoura a été officiellement fondée à la salle municipale.",
+        "ar": "تأسست JCI المعمورة رسميًا بقاعة البلدية.",
+        "en": "JCI Maamoura was officially founded at the municipal hall."
+      },
+      "photos": [
+        {
+          "file": "members-guests-gathered-stage-founding-assembly.jpg",
+          "alt": {
+            "fr": "Membres et invités réunis sur scène lors de l’assemblée constitutive",
+            "ar": "الأعضاء والضيوف على الركح خلال الجلسة التأسيسية",
+            "en": "Members and guests gathered on stage at the founding assembly"
+          }
+        },
+        {
+          "file": "seven-people-stand-behind-table-stage.jpg",
+          "alt": {
+            "fr": "Sept personnes debout derrière la table, sur scène",
+            "ar": "سبعة أشخاص واقفون خلف الطاولة على الركح",
+            "en": "Seven people stand behind the table on stage"
+          }
+        },
+        {
+          "file": "audience-seated-municipal-hall.jpg",
+          "alt": {
+            "fr": "Le public assis dans la salle municipale",
+            "ar": "الحضور جالسون في قاعة البلدية",
+            "en": "The audience seated in the municipal hall"
+          }
+        },
+        {
+          "file": "members-raise-hands-together-circle.jpg",
+          "alt": {
+            "fr": "Des membres lèvent la main ensemble, en cercle",
+            "ar": "أعضاء يرفعون أيديهم معًا في حلقة",
+            "en": "Members raise their hands together in a circle"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "JCI Hammamet, marraine de l’assemblée",
+            "ar": "JCI الحمامات، راعية الجلسة",
+            "en": "JCI Hammamet, sponsor of the assembly"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Du 1er au 16 septembre 2020",
+        "ar": "من 1 إلى 16 سبتمبر 2020",
+        "en": "1 to 16 September 2020"
+      },
+      "title": "متعاونين كلنا ناجحين",
+      "text": {
+        "fr": "Nous avons collecté des fournitures et des livres pour des élèves de familles dans le besoin.",
+        "ar": "جمعنا الأدوات والكتب المدرسية لفائدة تلاميذ من عائلات محتاجة.",
+        "en": "We collected school supplies and books for pupils from families in need."
+      },
+      "photos": [
+        {
+          "file": "four-people-stand-around-schoolbags-collected.jpg",
+          "alt": {
+            "fr": "Quatre personnes autour des cartables collectés",
+            "ar": "أربعة أشخاص حول المحافظ المدرسية التي تم جمعها",
+            "en": "Four people stand around the schoolbags collected"
+          }
+        },
+        {
+          "file": "volunteers-pose-selfie-under-red-tent.jpg",
+          "alt": {
+            "fr": "Des bénévoles en selfie sous la tente rouge de la collecte",
+            "ar": "متطوعون في صورة جماعية تحت خيمة جمع التبرعات",
+            "en": "Volunteers pose for a selfie under the red tent of the collection"
+          }
+        },
+        {
+          "file": "volunteers-sort-piles-school-books.jpg",
+          "alt": {
+            "fr": "Des bénévoles trient des piles de livres scolaires",
+            "ar": "متطوعون يفرزون أكداس الكتب المدرسية",
+            "en": "Volunteers sort piles of school books"
+          }
+        },
+        {
+          "file": "volunteers-around-laptop-collection-stand.jpg",
+          "alt": {
+            "fr": "Des bénévoles autour d’un ordinateur, au stand de collecte",
+            "ar": "متطوعون حول حاسوب في خيمة جمع التبرعات",
+            "en": "Volunteers around a laptop at the collection stand"
+          }
+        },
+        {
+          "file": "visitors-under-red-tent-collection-stand.jpg",
+          "alt": {
+            "fr": "Des visiteurs sous la tente rouge du stand de collecte",
+            "ar": "زوّار تحت الخيمة الحمراء لجمع التبرعات",
+            "en": "Visitors under the red tent of the collection stand"
+          }
+        },
+        {
+          "file": "poster-school-supplies-collection.jpg",
+          "alt": {
+            "fr": "Affiche de la collecte de fournitures scolaires",
+            "ar": "ملصق حملة جمع الأدوات المدرسية",
+            "en": "Poster of the school supplies collection"
+          },
+          "poster": "#FFFFFF"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "Croissant-Rouge tunisien de Béni Khiar, maison des jeunes",
+            "ar": "الهلال الأحمر التونسي ببني خيار، دار الشباب",
+            "en": "Tunisian Red Crescent of Beni Khiar, the youth centre"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "29 octobre 2020",
+        "ar": "29 أكتوبر 2020",
+        "en": "29 October 2020"
+      },
+      "title": {
+        "fr": "Le conseil municipal en direct",
+        "ar": "المجلس البلدي على المباشر",
+        "en": "Municipal council, live"
+      },
+      "text": {
+        "fr": "Nous avons diffusé la séance en direct et recueilli les questions des citoyens par un formulaire en ligne.",
+        "ar": "بثثنا جلسة المجلس مباشرة وجمعنا أسئلة المواطنين عبر استمارة على الإنترنت.",
+        "en": "We streamed the council session live and gathered citizens’ questions through an online form."
+      },
+      "photos": [
+        {
+          "file": "council-session-seen-through-phone-that.jpg",
+          "alt": {
+            "fr": "La séance du conseil, vue avec le téléphone qui la filme",
+            "ar": "جلسة المجلس والهاتف الذي يصوّرها",
+            "en": "The council session seen through the phone that films it"
+          }
+        },
+        {
+          "file": "volunteer-films-council-session-phone-tripod.jpg",
+          "alt": {
+            "fr": "Un bénévole filme la séance avec un téléphone sur trépied",
+            "ar": "متطوع يصوّر الجلسة بهاتف على حامل",
+            "en": "A volunteer films the council session with a phone on a tripod"
+          }
+        },
+        {
+          "file": "poster-announcing-live-session-29-october.jpg",
+          "alt": {
+            "fr": "Affiche annonçant la séance en direct du 29 octobre 2020",
+            "ar": "ملصق الإعلان عن البث المباشر يوم 29 أكتوبر 2020",
+            "en": "Poster announcing the live session on 29 October 2020"
+          },
+          "poster": "#1410B4"
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La municipalité de Maamoura",
+            "ar": "بلدية المعمورة",
+            "en": "The municipality of Maamoura"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "15 novembre 2020",
+        "ar": "15 نوفمبر 2020",
+        "en": "15 November 2020"
+      },
+      "title": {
+        "fr": "Assemblée générale élective",
+        "ar": "الجلسة العامة الانتخابية",
+        "en": "Elective general assembly"
+      },
+      "text": {
+        "fr": "Les membres se sont réunis sur Zoom pour élire le bureau 2021, présidé par Marwa Rhim.",
+        "ar": "اجتمع الأعضاء عبر Zoom لانتخاب مكتب 2021 برئاسة مروى رحيم.",
+        "en": "Members met on Zoom to elect the 2021 board, led by Marwa Rhim."
+      },
+      "photos": [
+        {
+          "file": "poster-elective-general-assembly-15-november.jpg",
+          "alt": {
+            "fr": "Affiche de l’assemblée générale élective du 15 novembre 2020 sur Zoom",
+            "ar": "ملصق الجلسة العامة الانتخابية يوم 15 نوفمبر 2020 عبر Zoom",
+            "en": "Poster of the elective general assembly, 15 November 2020 on Zoom"
+          },
+          "poster": "#4DB9CD"
+        },
+        {
+          "file": "four-participants-screen-during-online-assembly.jpg",
+          "alt": {
+            "fr": "Quatre participants à l’écran pendant l’assemblée en ligne",
+            "ar": "أربعة مشاركين على الشاشة خلال الجلسة عن بعد",
+            "en": "Four participants on screen during the online assembly"
+          },
+          "poster": "#130F2D"
+        }
+      ]
+    },
+    {
+      "date": "2020",
+      "title": {
+        "fr": "Site municipal et bibliothèque en ligne",
+        "ar": "موقع البلدية ومكتبة على الإنترنت",
+        "en": "Municipal website and online library"
+      },
+      "text": {
+        "fr": "Première phase de deux projets numériques : la refonte du site de la municipalité et une plateforme d’échange de livres et de revues.",
+        "ar": "المرحلة الأولى من مشروعين رقميين: إعادة تصميم موقع البلدية، ومنصّة لتبادل الكتب والمجلات.",
+        "en": "First phase of two digital projects: redesigning the municipality’s website, and a platform for exchanging books and magazines."
+      },
+      "photos": [
+        {
+          "file": "two-members-look-website-project-big.jpg",
+          "alt": {
+            "fr": "Deux membres devant le projet de site projeté à l’écran",
+            "ar": "عضوان أمام مشروع الموقع معروضًا على الشاشة",
+            "en": "Two members look at the website project on a big screen"
+          }
+        },
+        {
+          "file": "home-page-redesigned-municipal-website.jpg",
+          "alt": {
+            "fr": "Page d’accueil du nouveau site de la municipalité",
+            "ar": "الصفحة الرئيسية للموقع الجديد للبلدية",
+            "en": "Home page of the redesigned municipal website"
+          }
+        },
+        {
+          "file": "page-new-website-presenting-town-photos.jpg",
+          "alt": {
+            "fr": "Page du nouveau site qui présente la ville en photos",
+            "ar": "صفحة من الموقع الجديد تقدّم المدينة بالصور",
+            "en": "Page of the new website presenting the town in photos"
+          }
+        }
+      ],
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "La municipalité de Maamoura",
+            "ar": "بلدية المعمورة",
+            "en": "The municipality of Maamoura"
+          }
+        }
+      ]
+    }
+  ],
+  "membersTitle": {
+    "fr": "Développement et vie des membres",
+    "ar": "التنمية وحياة الأعضاء",
+    "en": "Development and members’ life"
+  },
+  "membersIntro": {
+    "fr": "Nous prenons aussi soin de notre équipe : accueillir les nouveaux membres et passer du temps ensemble pour créer la confiance.",
+    "ar": "نعتني أيضًا بفريقنا: نستقبل الأعضاء الجدد ونقضي وقتًا معًا لبناء الثقة.",
+    "en": "We take care of our own team too: welcoming new members, and time together to build trust."
+  },
+  "members": [
+    {
+      "date": {
+        "fr": "6 juin 2020",
+        "ar": "6 جوان 2020",
+        "en": "6 June 2020"
+      },
+      "title": {
+        "fr": "Journée d’intégration des membres fondateurs",
+        "ar": "يوم إدماج الأعضاء المؤسسين",
+        "en": "Integration day of the founding members"
+      },
+      "text": {
+        "fr": "Remue-méninges et travail d’équipe pour préparer le premier programme.",
+        "ar": "عصف ذهني وتدريب على العمل داخل الفريق لإعداد أول برنامج.",
+        "en": "Brainstorming and team building to prepare the first programme."
+      },
+      "photos": [
+        {
+          "file": "about-twenty-founding-members-pose-selfie.jpg",
+          "alt": {
+            "fr": "Une vingtaine de membres fondateurs posent pour un selfie",
+            "ar": "حوالي عشرين عضوًا مؤسسًا في صورة جماعية",
+            "en": "About twenty founding members pose for a selfie"
+          },
+          "pos": "0% 50%"
+        },
+        {
+          "file": "members-build-structure-together-straws.jpg",
+          "alt": {
+            "fr": "Des membres construisent ensemble une structure avec des pailles",
+            "ar": "أعضاء يبنون معًا هيكلًا بأعواد بلاستيكية",
+            "en": "Members build a structure together with straws"
+          }
+        },
+        {
+          "file": "members-brainstorm-around-large-sheet-paper.jpg",
+          "alt": {
+            "fr": "Des membres en remue-méninges autour d’une grande feuille",
+            "ar": "أعضاء في عصف ذهني حول ورقة كبيرة",
+            "en": "Members brainstorm around a large sheet of paper"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Juin 2020",
+        "ar": "جوان 2020",
+        "en": "June 2020"
+      },
+      "title": {
+        "fr": "Soirée d’été",
+        "ar": "مسامرات صيفية",
+        "en": "Summer evening"
+      },
+      "text": {
+        "fr": "Une soirée de musique et d’activités de loisirs sur la plage.",
+        "ar": "سهرة غنائية وأنشطة ترفيهية على شاطئ البحر.",
+        "en": "An evening of music and leisure activities on the beach."
+      },
+      "photos": [
+        {
+          "file": "two-musicians-play-qanun-violin-under.jpg",
+          "alt": {
+            "fr": "Deux musiciennes jouent du qanoun et du violon sous une tente",
+            "ar": "عازفتان على القانون والكمان تحت خيمة",
+            "en": "Two musicians play the qanun and the violin under a tent"
+          }
+        },
+        {
+          "file": "tent-beach-lit-candles-night.jpg",
+          "alt": {
+            "fr": "Une tente sur la plage éclairée à la bougie, la nuit",
+            "ar": "خيمة على الشاطئ مضاءة بالشموع ليلًا",
+            "en": "A tent on the beach lit by candles at night"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "Plusieurs rencontres en 2020",
+        "ar": "لقاءات متعددة سنة 2020",
+        "en": "Several meetings in 2020"
+      },
+      "title": "Coffee talk",
+      "text": {
+        "fr": "Des rencontres en plein air à Maamoura pour mieux se connaître et discuter des idées du programme.",
+        "ar": "لقاءات في فضاءات مفتوحة بالمعمورة لتوطيد العلاقات ومناقشة أفكار البرنامج.",
+        "en": "Open-air meetings around Maamoura to get to know each other and discuss ideas for the programme."
+      },
+      "photos": [
+        {
+          "file": "members-talk-around-long-table-garden.jpg",
+          "alt": {
+            "fr": "Des membres discutent autour d’une longue table dans un jardin",
+            "ar": "أعضاء يتحدثون حول طاولة طويلة في حديقة",
+            "en": "Members talk around a long table in a garden"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "9 août 2020",
+        "ar": "9 أوت 2020",
+        "en": "9 August 2020"
+      },
+      "title": {
+        "fr": "Journée à la mer",
+        "ar": "لمة البحر",
+        "en": "Day by the sea"
+      },
+      "text": {
+        "fr": "Une journée entière à la plage : baignade, jeux et déjeuner ensemble.",
+        "ar": "يوم كامل على الشاطئ: سباحة وألعاب شاطئية وغداء جماعي.",
+        "en": "A full day on the beach: swimming, beach games and lunch together."
+      },
+      "photos": [
+        {
+          "file": "members-pose-selfie-under-parasols-beach.jpg",
+          "alt": {
+            "fr": "Des membres posent pour un selfie sous des parasols, à la plage",
+            "ar": "أعضاء في صورة جماعية تحت المظلات على الشاطئ",
+            "en": "Members pose for a selfie under parasols on the beach"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "18 et 27 septembre 2020",
+        "ar": "18 و27 سبتمبر 2020",
+        "en": "18 and 27 September 2020"
+      },
+      "title": {
+        "fr": "Journées de recrutement",
+        "ar": "أيام الانتداب",
+        "en": "Recruitment days"
+      },
+      "text": {
+        "fr": "À la maison des jeunes, nous avons reçu en entretien les candidats au statut de membre observateur.",
+        "ar": "في دار الشباب، أجرينا مقابلات مع المترشحين لصفة عضو ملاحظ.",
+        "en": "At the youth centre, we interviewed people who wanted to become observer members."
+      },
+      "photos": [
+        {
+          "file": "candidate-faces-three-masked-members-behind.jpg",
+          "alt": {
+            "fr": "Une candidate face à trois membres masqués, derrière une banderole JCI",
+            "ar": "مترشحة أمام ثلاثة أعضاء بكمامات خلف لافتة JCI",
+            "en": "A candidate faces three masked members behind a JCI banner"
+          }
+        },
+        {
+          "file": "candidate-interview-three-members.jpg",
+          "alt": {
+            "fr": "Un candidat en entretien avec trois membres",
+            "ar": "مترشح في مقابلة مع ثلاثة أعضاء",
+            "en": "A candidate in an interview with three members"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "11 octobre 2020",
+        "ar": "11 أكتوبر 2020",
+        "en": "11 October 2020"
+      },
+      "title": {
+        "fr": "Journée d’intégration des nouveaux membres",
+        "ar": "يوم إدماج الأعضاء الجدد",
+        "en": "Integration day of the new members"
+      },
+      "text": {
+        "fr": "Onze nouveaux membres découvrent la JCI avec des exercices en équipe, animés par un formateur de JCI Hammamet.",
+        "ar": "11 عضوًا جديدًا يكتشفون JCI من خلال تمارين جماعية يؤطرها مكوّن من JCI الحمامات.",
+        "en": "Eleven new members discover JCI through teamwork exercises, led by a trainer from JCI Hammamet."
+      },
+      "photos": [
+        {
+          "file": "new-members-sit-rugs-circle-outdoors.jpg",
+          "alt": {
+            "fr": "De nouveaux membres assis en cercle sur des tapis, en plein air",
+            "ar": "أعضاء جدد جالسون في حلقة على زرابي في الهواء الطلق",
+            "en": "New members sit on rugs in a circle, outdoors"
+          }
+        },
+        {
+          "file": "new-members-balloons-under-red-tent.jpg",
+          "alt": {
+            "fr": "De nouveaux membres avec des ballons sous une tente rouge",
+            "ar": "أعضاء جدد مع بالونات تحت خيمة حمراء",
+            "en": "New members with balloons under a red tent"
+          }
+        }
+      ]
+    }
+  ],
+  "trainingsTitle": {
+    "fr": "Nos formations",
+    "ar": "دوراتنا التكوينية",
+    "en": "Our training"
+  },
+  "trainingsIntro": {
+    "fr": "Les membres apprennent, puis mettent en pratique dans nos projets. Des formateurs reconnus au niveau national ont animé 13 séances, et un cours d’allemand a complété l’année.",
+    "ar": "يتعلّم الأعضاء ثم يطبّقون ما تعلّموه في مشاريعنا. أشرف مكوّنون ذوو كفاءات وطنية على 13 حصة، وأُضيفت إليها دورة في اللغة الألمانية.",
+    "en": "Members learn first, then put it into practice in our projects. Nationally recognised trainers led 13 sessions, and a German course completed the year."
+  },
+  "trainings": [
+    {
+      "title": {
+        "fr": "ABC de la JCI",
+        "ar": "أساسيات JCI",
+        "en": "The ABC of JCI"
+      },
+      "date": {
+        "fr": "18 juillet 2020",
+        "ar": "18 جويلية 2020",
+        "en": "18 July 2020"
+      },
+      "photo": {
+        "file": "participants-first-training-pose-selfie.jpg",
+        "alt": {
+          "fr": "Les participants à la première formation en selfie",
+          "ar": "المشاركون في أول دورة تكوينية في صورة جماعية",
+          "en": "Participants of the first training pose for a selfie"
+        }
+      },
+      "participants": {
+        "fr": "16 participants",
+        "ar": "16 مشاركًا",
+        "en": "16 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Sponsoring",
+        "ar": "الاستشهار والرعاية",
+        "en": "Sponsoring"
+      },
+      "date": {
+        "fr": "25 juillet 2020",
+        "ar": "25 جويلية 2020",
+        "en": "25 July 2020"
+      },
+      "photo": {
+        "file": "members-around-long-tables-listen-trainer.jpg",
+        "alt": {
+          "fr": "Des membres autour de longues tables écoutent le formateur",
+          "ar": "أعضاء حول طاولات طويلة يستمعون إلى المكوّن",
+          "en": "Members around long tables listen to the trainer"
+        }
+      },
+      "participants": {
+        "fr": "13 participants",
+        "ar": "13 مشاركًا",
+        "en": "13 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Déroulement d’une assemblée",
+        "ar": "سير الجلسة العامة",
+        "en": "Running an assembly"
+      },
+      "date": {
+        "fr": "9 août 2020",
+        "ar": "9 أوت 2020",
+        "en": "9 August 2020"
+      },
+      "photo": {
+        "file": "members-around-oval-table-during-session.jpg",
+        "alt": {
+          "fr": "Des membres autour d’une table ovale pendant la séance",
+          "ar": "أعضاء حول طاولة بيضوية خلال الحصة",
+          "en": "Members around an oval table during the session"
+        }
+      },
+      "participants": {
+        "fr": "18 participants",
+        "ar": "18 مشاركًا",
+        "en": "18 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Team building",
+        "ar": "بناء الفريق",
+        "en": "Team building"
+      },
+      "date": {
+        "fr": "14 août 2020",
+        "ar": "14 أوت 2020",
+        "en": "14 August 2020"
+      },
+      "photo": {
+        "file": "small-groups-work-together-around-tables.jpg",
+        "alt": {
+          "fr": "Des petits groupes travaillent ensemble autour de tables",
+          "ar": "مجموعات صغيرة تعمل معًا حول الطاولات",
+          "en": "Small groups work together around tables"
+        }
+      },
+      "participants": {
+        "fr": "14 participants",
+        "ar": "14 مشاركًا",
+        "en": "14 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Procédure parlementaire",
+        "ar": "الإجراءات البرلمانية",
+        "en": "Parliamentary procedure"
+      },
+      "date": {
+        "fr": "25 août 2020",
+        "ar": "25 أوت 2020",
+        "en": "25 August 2020"
+      },
+      "photo": {
+        "file": "trainer-speaks-beside-projected-slide.jpg",
+        "alt": {
+          "fr": "Le formateur parle à côté d’une diapositive projetée",
+          "ar": "المكوّن يتحدث بجانب شريحة معروضة",
+          "en": "The trainer speaks beside a projected slide"
+        }
+      },
+      "participants": {
+        "fr": "18 participants",
+        "ar": "18 مشاركًا",
+        "en": "18 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Planification stratégique",
+        "ar": "التخطيط الاستراتيجي",
+        "en": "Strategic planning"
+      },
+      "date": {
+        "fr": "27 septembre 2020",
+        "ar": "27 سبتمبر 2020",
+        "en": "27 September 2020"
+      },
+      "photo": {
+        "file": "trainer-talks-members-around-meeting-table.jpg",
+        "alt": {
+          "fr": "Le formateur échange avec les membres autour de la table",
+          "ar": "المكوّن يتحاور مع الأعضاء حول الطاولة",
+          "en": "The trainer talks with members around the meeting table"
+        }
+      },
+      "participants": {
+        "fr": "16 participants",
+        "ar": "16 مشاركًا",
+        "en": "16 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Travail en équipe",
+        "ar": "العمل ضمن الفريق",
+        "en": "Teamwork"
+      },
+      "date": {
+        "fr": "11 octobre 2020",
+        "ar": "11 أكتوبر 2020",
+        "en": "11 October 2020"
+      },
+      "photo": {
+        "file": "new-members-balloons-under-red-tent.jpg",
+        "alt": {
+          "fr": "De nouveaux membres avec des ballons sous une tente rouge",
+          "ar": "أعضاء جدد مع بالونات تحت خيمة حمراء",
+          "en": "New members with balloons under a red tent"
+        }
+      },
+      "participants": {
+        "fr": "23 participants",
+        "ar": "23 مشاركًا",
+        "en": "23 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Cours d’allemand",
+        "ar": "دورة في اللغة الألمانية",
+        "en": "German course"
+      },
+      "date": {
+        "fr": "Octobre et novembre 2020",
+        "ar": "أكتوبر ونوفمبر 2020",
+        "en": "October and November 2020"
+      },
+      "photo": {
+        "file": "trainer-points-sheet-notes-whiteboard.jpg",
+        "alt": {
+          "fr": "Une formatrice montre une feuille de notes au tableau",
+          "ar": "مكوّنة تشير إلى ورقة ملاحظات على السبورة",
+          "en": "A trainer points to a sheet of notes on the whiteboard"
+        }
+      }
+    },
+    {
+      "title": {
+        "fr": "Informatique, messagerie et Word",
+        "ar": "استعمال الحاسوب والبريد الإلكتروني وWord",
+        "en": "Computer use, email and Word"
+      },
+      "date": {
+        "fr": "Avril et mai 2020",
+        "ar": "أفريل وماي 2020",
+        "en": "April and May 2020"
+      },
+      "photo": {
+        "file": "trainer-helps-municipal-staff-laptops.jpg",
+        "alt": {
+          "fr": "Une formatrice aide des agents municipaux sur leurs ordinateurs",
+          "ar": "مكوّنة تساعد أعوان البلدية على حواسيبهم",
+          "en": "A trainer helps municipal staff at their laptops"
+        }
+      }
+    },
+    {
+      "title": "Excel",
+      "date": {
+        "fr": "À partir du 21 octobre 2020",
+        "ar": "بداية من 21 أكتوبر 2020",
+        "en": "From 21 October 2020"
+      },
+      "photo": {
+        "file": "trainer-leans-over-participants-laptop.jpg",
+        "alt": {
+          "fr": "Un formateur aide une participante devant son ordinateur",
+          "ar": "مكوّن يساعد مشاركة أمام حاسوبها",
+          "en": "A trainer leans over a participant’s laptop"
+        }
+      }
+    },
+    {
+      "title": {
+        "fr": "Forum du Cap-Bon, 2e édition",
+        "ar": "منتدى الوطن القبلي، الدورة الثانية",
+        "en": "Cap Bon Forum, second edition"
+      },
+      "date": {
+        "fr": "16 et 17 octobre 2020",
+        "ar": "16 و17 أكتوبر 2020",
+        "en": "16 and 17 October 2020"
+      },
+      "photo": {
+        "file": "poster-second-cap-bon-forum-map.jpg",
+        "alt": {
+          "fr": "Affiche du 2e Forum du Cap-Bon, sur une carte de la région",
+          "ar": "ملصق منتدى الوطن القبلي الثاني على خريطة الجهة",
+          "en": "Poster of the second Cap Bon Forum, on a map of the region"
+        },
+        "poster": "#4F86C6"
+      }
+    },
+    {
+      "title": {
+        "fr": "Qui fait quoi",
+        "ar": "من يفعل ماذا",
+        "en": "Who does what"
+      },
+      "date": {
+        "fr": "20 octobre 2020",
+        "ar": "20 أكتوبر 2020",
+        "en": "20 October 2020"
+      },
+      "photo": {
+        "file": "poster-training-qui-fait-quoi.jpg",
+        "alt": {
+          "fr": "Affiche de la formation « Qui fait quoi »",
+          "ar": "ملصق دورة «من يفعل ماذا»",
+          "en": "Poster of the training “Qui fait quoi”"
+        },
+        "poster": "#F7F3E7"
+      },
+      "participants": {
+        "fr": "47 participants",
+        "ar": "47 مشاركًا",
+        "en": "47 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Prise de parole en public",
+        "ar": "فن الخطابة",
+        "en": "Public speaking"
+      },
+      "date": {
+        "fr": "Novembre 2020",
+        "ar": "نوفمبر 2020",
+        "en": "November 2020"
+      },
+      "photo": {
+        "file": "poster-public-speaking-training.jpg",
+        "alt": {
+          "fr": "Affiche de la formation à la prise de parole en public",
+          "ar": "ملصق دورة فن الخطابة",
+          "en": "Poster of the public speaking training"
+        },
+        "poster": "#2F526D"
+      },
+      "participants": {
+        "fr": "43 participants",
+        "ar": "43 مشاركًا",
+        "en": "43 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Gestion du stress et du temps",
+        "ar": "إدارة الضغط والوقت",
+        "en": "Managing stress and time"
+      },
+      "date": {
+        "fr": "29 novembre 2020",
+        "ar": "29 نوفمبر 2020",
+        "en": "29 November 2020"
+      },
+      "photo": {
+        "file": "poster-stress-management-training.jpg",
+        "alt": {
+          "fr": "Affiche de la formation à la gestion du stress",
+          "ar": "ملصق دورة إدارة الضغط",
+          "en": "Poster of the stress management training"
+        },
+        "poster": "#04192A"
+      },
+      "participants": {
+        "fr": "32 participants",
+        "ar": "32 مشاركًا",
+        "en": "32 participants"
+      }
+    },
+    {
+      "title": {
+        "fr": "Techniques de communication",
+        "ar": "تقنيات التواصل",
+        "en": "Communication techniques"
+      },
+      "date": {
+        "fr": "12 décembre 2020",
+        "ar": "12 ديسمبر 2020",
+        "en": "12 December 2020"
+      },
+      "photo": {
+        "file": "poster-communication-techniques-training.jpg",
+        "alt": {
+          "fr": "Affiche de la formation aux techniques de communication",
+          "ar": "ملصق دورة تقنيات التواصل",
+          "en": "Poster of the communication techniques training"
+        },
+        "poster": "#E9E9EC"
+      },
+      "participants": {
+        "fr": "28 participants",
+        "ar": "28 مشاركًا",
+        "en": "28 participants"
+      }
+    }
+  ],
+  "figuresTitle": {
+    "fr": "2020 en chiffres",
+    "ar": "2020 بالأرقام",
+    "en": "2020 in figures"
+  },
+  "figures": [
+    {
+      "title": {
+        "fr": "Organisé pour les membres",
+        "ar": "ما نظّمناه لفائدة الأعضاء",
+        "en": "What we organised for members"
+      },
+      "rows": [
+        {
+          "label": {
+            "fr": "Formations, hors forum",
+            "ar": "دورات تكوينية، دون المنتدى",
+            "en": "Training courses, forum aside"
+          },
+          "value": 12
+        },
+        {
+          "label": {
+            "fr": "Activités de développement",
+            "ar": "أنشطة تنمية",
+            "en": "Development activities"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "fr": "Forum",
+            "ar": "منتدى",
+            "en": "Forum"
+          },
+          "value": 1
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Nos membres",
+        "ar": "أعضاؤنا",
+        "en": "Our members"
+      },
+      "rows": [
+        {
+          "label": {
+            "fr": "Membres titulaires",
+            "ar": "أعضاء كاملو العضوية",
+            "en": "Full members"
+          },
+          "value": 23
+        },
+        {
+          "label": {
+            "fr": "Membres observateurs",
+            "ar": "أعضاء ملاحظون",
+            "en": "Observer members"
+          },
+          "value": 11
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Femmes et hommes",
+        "ar": "النساء والرجال",
+        "en": "Women and men"
+      },
+      "rows": [
+        {
+          "label": {
+            "fr": "Femmes",
+            "ar": "نساء",
+            "en": "Women"
+          },
+          "value": 12
+        },
+        {
+          "label": {
+            "fr": "Hommes",
+            "ar": "رجال",
+            "en": "Men"
+          },
+          "value": 12
+        }
+      ]
+    }
+  ],
+  "boardTitle": {
+    "fr": "Le bureau 2020",
+    "ar": "المكتب التنفيذي 2020",
+    "en": "The 2020 board"
+  },
+  "thanks": {
+    "fr": "Merci à JCI Hammamet, à la municipalité de Maamoura, au Croissant-Rouge tunisien de Béni Khiar, à la maison des jeunes de Maamoura et aux organisations locales de la JCI qui nous ont aidés en 2020.",
+    "ar": "شكرًا لـ JCI الحمامات وبلدية المعمورة والهلال الأحمر التونسي ببني خيار ودار الشباب بالمعمورة والغرف المحلية التي ساعدتنا سنة 2020.",
+    "en": "With thanks to JCI Hammamet, the municipality of Maamoura, the Tunisian Red Crescent of Beni Khiar, the Maamoura youth centre and the local JCI organisations that helped us in 2020."
+  },
+  "board": [
+    {
+      "name": {
+        "fr": "Marwa Rhim",
+        "ar": "مروى رحيم",
+        "en": "Marwa Rhim"
+      },
+      "role": {
+        "fr": "Présidente",
+        "ar": "رئيسة الغرفة",
+        "en": "President"
+      },
+      "photo": "bureau-marwa-rhim.jpg"
+    },
+    {
+      "name": {
+        "fr": "Idriss Bediss",
+        "ar": "ادريس باديس",
+        "en": "Idriss Bediss"
+      },
+      "role": {
+        "fr": "Secrétaire général",
+        "ar": "كاتب عام",
+        "en": "Secretary general"
+      },
+      "photo": "bureau-idriss-bediss.jpg"
+    },
+    {
+      "name": {
+        "fr": "Maissa Chaouch",
+        "ar": "ميساء الشاوش",
+        "en": "Maissa Chaouch"
+      },
+      "role": {
+        "fr": "Vice-présidente, VPFD",
+        "ar": "نائبة رئيس، VPFD",
+        "en": "Vice-president, VPFD"
+      },
+      "photo": "bureau-maissa-chaouch.jpg"
+    },
+    {
+      "name": {
+        "fr": "Sayed Zamiti",
+        "ar": "السيد الزميتي",
+        "en": "Sayed Zamiti"
+      },
+      "role": {
+        "fr": "Vice-président, VPPRE",
+        "ar": "نائب رئيس، VPPRE",
+        "en": "Vice-president, VPPRE"
+      },
+      "photo": "bureau-sayed-zamiti.jpg"
+    },
+    {
+      "name": {
+        "fr": "Amel Essid",
+        "ar": "أمال الصيد",
+        "en": "Amel Essid"
+      },
+      "role": {
+        "fr": "Trésorière",
+        "ar": "أمينة المال",
+        "en": "Treasurer"
+      },
+      "photo": "bureau-amel-essid.jpg"
+    },
+    {
+      "name": {
+        "fr": "Hidaya Haj Kacem",
+        "ar": "هداية الحاج قاسم",
+        "en": "Hidaya Haj Kacem"
+      },
+      "role": {
+        "fr": "Conseil juridique",
+        "ar": "استشارة قانونية",
+        "en": "Legal adviser"
+      }
+    },
+    {
+      "name": {
+        "fr": "Omar Makhlouf",
+        "ar": "عمر مخلوف",
+        "en": "Omar Makhlouf"
+      },
+      "role": {
+        "fr": "Conseil média",
+        "ar": "استشارة إعلامية",
+        "en": "Media adviser"
+      },
+      "photo": "bureau-omar-makhlouf.jpg"
+    },
+    {
+      "name": {
+        "fr": "Zayneb Baouendi",
+        "ar": "زينب الباوندي",
+        "en": "Zayneb Baouendi"
+      },
+      "role": {
+        "fr": "Conseil média",
+        "ar": "استشارة إعلامية",
+        "en": "Media adviser"
+      },
+      "photo": "bureau-zayneb-baouendi.jpg"
+    }
+  ]
+}

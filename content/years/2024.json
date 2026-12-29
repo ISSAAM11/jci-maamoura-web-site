@@ -1,0 +1,100 @@
+{
+  "year": 2024,
+  "summary": {
+    "fr": "Un festival du patrimoine, une collecte de fournitures scolaires et des journées sur l’agriculture biologique.",
+    "ar": "مهرجان للتراث وحملة لجمع الأدوات المدرسية وأيام حول الفلاحة البيولوجية.",
+    "en": "A heritage festival, a school supplies collection and organic farming days."
+  },
+  "cover": {
+    "file": "musicians-white-drums-seated-front-woven.jpg",
+    "alt": {
+      "fr": "Des musiciens en blanc avec des percussions, assis devant une tenture rouge tissée",
+      "ar": "موسيقيون باللباس الأبيض مع آلات إيقاع أمام نسيج أحمر",
+      "en": "Musicians in white with drums, seated in front of a woven red hanging"
+    }
+  },
+  "actionsTitle": {
+    "fr": "Toutes les actions de 2024",
+    "ar": "كل أعمال سنة 2024",
+    "en": "All the actions of 2024"
+  },
+  "actions": [
+    {
+      "date": "2024",
+      "title": "المعمورة زمان",
+      "text": {
+        "fr": "Un festival du patrimoine et de l’artisanat pour le 27 Ramadan.",
+        "ar": "مهرجان للتراث والصناعات التقليدية ليلة 27 رمضان.",
+        "en": "A festival of heritage and craft for 27 Ramadan."
+      },
+      "photos": [
+        {
+          "file": "musicians-white-drums-seated-front-woven.jpg",
+          "alt": {
+            "fr": "Des musiciens en blanc avec des percussions, assis devant une tenture rouge tissée",
+            "ar": "موسيقيون باللباس الأبيض مع آلات إيقاع أمام نسيج أحمر",
+            "en": "Musicians in white with drums, seated in front of a woven red hanging"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "title": "متعاونين كلنا ناجحين",
+      "text": {
+        "fr": "Des fournitures et des livres scolaires collectés pour des familles dans le besoin.",
+        "ar": "جمع الأدوات والكتب المدرسية لفائدة العائلات المحتاجة.",
+        "en": "School supplies and books collected for families in need."
+      },
+      "photos": [
+        {
+          "file": "four-volunteers-jci-maamoura-collection-stand.jpg",
+          "alt": {
+            "fr": "Quatre bénévoles à un stand de collecte de JCI Maamoura",
+            "ar": "أربعة متطوّعين في نقطة تجميع تابعة لـ JCI المعمورة",
+            "en": "Four volunteers at a JCI Maamoura collection stand"
+          }
+        },
+        {
+          "file": "two-volunteers-beside-tall-stacks-school.jpg",
+          "alt": {
+            "fr": "Deux bénévoles à côté de grandes piles de livres scolaires",
+            "ar": "متطوعان بجانب أكداس عالية من الكتب المدرسية",
+            "en": "Two volunteers beside tall stacks of school books"
+          }
+        }
+      ]
+    },
+    {
+      "date": {
+        "fr": "18 et 26 mai 2024",
+        "ar": "18 و26 ماي 2024",
+        "en": "18 and 26 May 2024"
+      },
+      "title": {
+        "fr": "Journées de sensibilisation à l’agriculture biologique",
+        "ar": "أيام تحسيسية حول الفلاحة البيولوجية",
+        "en": "Organic farming awareness days"
+      },
+      "text": {
+        "fr": "Les 18 et 26 mai, les membres de JCI Maamoura et de JCI Haouaria ont découvert les bases de l’agriculture biologique et de l’alimentation durable.",
+        "ar": "يومي 18 و26 ماي، تعرّف أعضاء JCI المعمورة وJCI الهوارية على أساسيات الفلاحة البيولوجية والتغذية المستدامة.",
+        "en": "On 18 and 26 May, members of JCI Maamoura and JCI Haouaria learned the basics of organic farming and sustainable food."
+      },
+      "facts": [
+        {
+          "label": {
+            "fr": "Avec",
+            "ar": "مع",
+            "en": "With"
+          },
+          "value": {
+            "fr": "UNObio, JCI Haouaria",
+            "ar": "UNObio وJCI الهوارية",
+            "en": "UNObio, JCI Haouaria"
+          }
+        }
+      ]
+    }
+  ]
+}

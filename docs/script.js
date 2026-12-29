@@ -6,17 +6,18 @@ menuBtn.addEventListener('click', () => {
   menuBtn.setAttribute('aria-expanded', open);
 });
 
-const drop = document.querySelector('.drop');
-const dropBtn = document.querySelector('.drop-btn');
-const setDrop = open => {
+// The two lists of the menu: years and languages.
+const drops = [...document.querySelectorAll('.drop')];
+const setDrop = (drop, open) => {
   drop.classList.toggle('open', open);
-  dropBtn.setAttribute('aria-expanded', open);
+  drop.querySelector('button').setAttribute('aria-expanded', open);
 };
-dropBtn.addEventListener('click', () => setDrop(!drop.classList.contains('open')));
-document.addEventListener('click', e => { if (!drop.contains(e.target)) setDrop(false); });
+drops.forEach(drop => drop.querySelector('button').addEventListener('click', () => setDrop(drop, !drop.classList.contains('open'))));
+document.addEventListener('click', e => drops.forEach(drop => { if (!drop.contains(e.target)) setDrop(drop, false); }));
 document.addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;
-  if (drop.classList.contains('open')) { setDrop(false); dropBtn.focus(); }
+  const open = drops.find(drop => drop.classList.contains('open'));
+  if (open) { setDrop(open, false); open.querySelector('button').focus(); }
   else if (menu.classList.contains('open')) { menuBtn.click(); menuBtn.focus(); }
 });
 

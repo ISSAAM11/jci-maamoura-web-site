@@ -147,7 +147,7 @@ ${link('programs.html', T.programs.nav)}
 ${link('partners.html', T.partners.nav)}
 ${link('contact.html', T.contact.nav)}
 </nav>
-<nav class="langs" aria-label="${attr(C.language)}">${LANGS.map(l => `<a href="${base}${l.folder}${file}" lang="${l.code}" hreflang="${l.code}"${l === L ? ' aria-current="true"' : ''} title="${l.name}">${l.code === 'ar' ? 'ع' : l.code.toUpperCase()}</a>`).join('')}</nav>
+<nav class="langs" aria-label="${attr(C.language)}"><div class="drop"><button type="button" class="lang-btn" aria-expanded="false" aria-label="${attr(C.language)} : ${L.name}"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c5 5 5 11 0 16M10 2c-5 5-5 11 0 16"/></svg>${L.name}</button><div class="drop-list">${LANGS.map(l => `<a href="${base}${l.folder}${file}" lang="${l.code}" hreflang="${l.code}"${l === L ? ' aria-current="true"' : ''}>${l.name}</a>`).join('')}</div></div></nav>
 <div class="actions">${memberButton('btn ghost small')}<a class="btn small" href="contact.html#partner">${t(C.becomePartner)}</a></div>
 </div></div></header>
 <main id="main">

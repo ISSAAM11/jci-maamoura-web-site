@@ -48,6 +48,10 @@ Ouvrez le fichier de l'année et ajoutez un bloc dans `actions` :
 - Pour une action importante, ajoutez `"important": true` : elle s'affiche en grand sur la page de l'année.
 - Sans photo, laissez `"photos": []` : l'action s'affiche en simple ligne de texte.
 
+Le fichier d'une année peut aussi contenir `members` (vie des membres), `trainings` (formations), `meetings` (rencontres JCI) et `board` (le bureau). `2026.json` les utilise toutes : prenez-le comme exemple.
+
+Le dossier `media/` (rapports, budgets) reste sur votre ordinateur : il n'est jamais envoyé sur GitHub.
+
 ### Ajouter une année
 
 Copiez un fichier de `content/years/`, par exemple `2024.json` en `2022.json`, puis changez `year` et le contenu. Une année apparaît sur le site dès qu'elle contient au moins une action. `2023.json` existe déjà et attend ses actions.

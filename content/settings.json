@@ -3,29 +3,54 @@
   "formspreeId": "",
   "memberForm": "https://docs.google.com/forms/d/e/1FAIpQLSdi-HEicwezGueAJutIaEOpzgf6PWvtdKPofEdZclchTnRG1w/viewform",
   "email": "jci.maamoura@gmail.com",
-  "map": {
-    "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12800!2d10.8084675!3d36.4653274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1302bd56093bf635%3A0x8f8e0587983c0417!2sAl-Maamoura!5e0!3m2!1s{lang}!2stn",
-    "link": "https://www.google.com/maps/place/Al-Maamoura/@36.463599,10.8005689,16z/data=!3m1!4b1!4m6!3m5!1s0x1302bd56093bf635:0x8f8e0587983c0417!8m2!3d36.4653274!4d10.8084675!16s%2Fm%2F0b6p6xj"
-  },
+  "map": { "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12800!2d10.8084675!3d36.4653274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1302bd56093bf635%3A0x8f8e0587983c0417!2sAl-Maamoura!5e0!3m2!1s{lang}!2stn", "link": "https://www.google.com/maps/place/Al-Maamoura/@36.463599,10.8005689,16z/data=!3m1!4b1!4m6!3m5!1s0x1302bd56093bf635:0x8f8e0587983c0417!8m2!3d36.4653274!4d10.8084675!16s%2Fm%2F0b6p6xj" },
   "phone": "+216 55 721 551",
   "whatsapp": true,
-  "social": {
-    "facebook": "https://www.facebook.com/JCI.Maamoura",
-    "instagram": "https://www.instagram.com/jci_maamoura/",
-    "tiktok": "https://www.tiktok.com/@jcimaamoura20"
-  },
+  "social": { "facebook": "https://www.facebook.com/JCI.Maamoura", "instagram": "https://www.instagram.com/jci_maamoura/", "tiktok": "https://www.tiktok.com/@jcimaamoura20" },
   "figures": [
-    { "value": "2020", "label": { "fr": "année de notre création", "ar": "سنة التأسيس", "en": "the year we were founded" } },
-    { "value": "25+", "label": { "fr": "membres actifs", "ar": "عضوًا نشيطًا", "en": "active members" } },
-    { "value": "20+", "label": { "fr": "projets réalisés", "ar": "مشروعًا منجزًا", "en": "projects completed" } },
-    { "value": "50+", "label": { "fr": "formations", "ar": "دورة تكوينية", "en": "training sessions run" } }
+    {
+      "value": "2020",
+      "label": { "fr": "année de notre création", "ar": "سنة التأسيس", "en": "the year we were founded" }
+    },
+    {
+      "value": "25+",
+      "label": { "fr": "membres actifs", "ar": "عضوًا نشيطًا", "en": "active members" }
+    },
+    {
+      "value": "20+",
+      "label": { "fr": "projets réalisés", "ar": "مشروعًا منجزًا", "en": "projects completed" }
+    },
+    {
+      "value": "50+",
+      "label": { "fr": "formations", "ar": "دورة تكوينية", "en": "training sessions run" }
+    }
   ],
   "team": [
-    { "name": "", "role": { "fr": "", "ar": "", "en": "" }, "photo": "" },
-    { "name": "", "role": { "fr": "", "ar": "", "en": "" }, "photo": "" },
-    { "name": "", "role": { "fr": "", "ar": "", "en": "" }, "photo": "" },
-    { "name": "", "role": { "fr": "", "ar": "", "en": "" }, "photo": "" },
-    { "name": "", "role": { "fr": "", "ar": "", "en": "" }, "photo": "" }
+    {
+      "name": "",
+      "role": { "fr": "", "ar": "", "en": "" },
+      "photo": ""
+    },
+    {
+      "name": "",
+      "role": { "fr": "", "ar": "", "en": "" },
+      "photo": ""
+    },
+    {
+      "name": "",
+      "role": { "fr": "", "ar": "", "en": "" },
+      "photo": ""
+    },
+    {
+      "name": "",
+      "role": { "fr": "", "ar": "", "en": "" },
+      "photo": ""
+    },
+    {
+      "name": "",
+      "role": { "fr": "", "ar": "", "en": "" },
+      "photo": ""
+    }
   ],
   "partners": [
     {
@@ -36,7 +61,12 @@
     {
       "logo": "logo-aplm-association.png",
       "name": { "fr": "Association APLM", "ar": "جمعية APLM", "en": "APLM association" },
-      "text": { "fr": "Association de protection du littoral, à Maamoura.", "ar": "جمعية حماية الشريط الساحلي بالمعمورة.", "en": "An association that protects the coast in Maamoura." }
+      "text": { "fr": "Association de protection du littoral, à Maamoura. Accord de partenariat signé en mars 2026.", "ar": "جمعية حماية الشريط الساحلي بالمعمورة. أُمضيت اتفاقية الشراكة في مارس 2026.", "en": "An association that protects the coast in Maamoura. Partnership agreement signed in March 2026." }
+    },
+    {
+      "logo": "",
+      "name": "ACT CONSULT",
+      "text": { "fr": "Audit, formation et assistance. Accord de partenariat signé en mars 2026.", "ar": "التدقيق والتكوين والمرافقة. أُمضيت اتفاقية الشراكة في مارس 2026.", "en": "Auditing, training and support. Partnership agreement signed in March 2026." }
     },
     {
       "logo": "logo-avec-association.png",

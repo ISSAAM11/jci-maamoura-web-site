@@ -257,6 +257,7 @@ p{text-wrap:pretty}
 .frame img{width:100%;height:100%;object-fit:contain}
 .frame,.logos a{overflow:hidden}
 .frame img{position:relative;min-height:0}
+.frame span{font-size:26px;font-weight:700;line-height:1.2;text-align:center}
 .cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 48px}
 .cta p{margin-top:8px}
 
@@ -285,6 +286,11 @@ p{text-wrap:pretty}
 .agenda li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid var(--line);line-height:1.5}
 .agenda strong{font-weight:600}
 .agenda span{flex:none;color:var(--deep)}
+.meetings .g{aspect-ratio:auto;min-height:100%}
+.meetings .g>*{grid-column:span 3}
+.meetings .g>:first-child{grid-column:1/-1}
+.meetings .agenda li{line-height:1.4}
+.meetings .agenda span{flex:0 1 auto;max-width:50%;text-align:end}
 .bars h3{margin-bottom:14px}
 .bars ul{display:flex;flex-direction:column;gap:14px}
 .bars li{display:grid;grid-template-columns:1fr auto;gap:6px 12px}
@@ -393,6 +399,7 @@ p{text-wrap:pretty}
   .contact-top .form{grid-area:auto}
   .map iframe{min-height:300px}
   .about-top .g{height:auto;aspect-ratio:5/4}
+  .meetings .g{min-height:0;aspect-ratio:1}
   .single .card>:first-child,.sessions .card>:first-child{grid-row:auto}
   .sessions .card{grid-template-rows:none}
   .choice:first-child,.year-hero>div{padding-inline:var(--gutter)}
@@ -413,6 +420,8 @@ p{text-wrap:pretty}
   .story div::before{top:4px;inset-inline-start:-10px}
   .about .form>.pair+p,.about .form>.pair+p+p{grid-column:1/-1}
   .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .meetings .agenda li{flex-direction:column;gap:2px}
+  .meetings .agenda span{max-width:none;text-align:start}
   .logos a{height:132px;padding:14px}
   .logos img{max-height:102px}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}

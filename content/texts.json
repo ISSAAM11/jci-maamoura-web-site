@@ -40,12 +40,30 @@
     ],
     "storyTitle": { "fr": "Notre histoire", "ar": "قصتنا", "en": "Our story" },
     "story": [
-      { "date": { "fr": "6 juin 2020", "ar": "6 جوان 2020", "en": "6 June 2020" }, "text": { "fr": "Les membres fondateurs se retrouvent pour une première journée d’intégration.", "ar": "يلتقي الأعضاء المؤسسون في أول يوم إدماج.", "en": "The founding members meet for a first integration day." } },
-      { "date": { "fr": "30 août 2020", "ar": "30 أوت 2020", "en": "30 August 2020" }, "text": { "fr": "Assemblée générale constitutive à la salle municipale, avec JCI Hammamet pour marraine.", "ar": "الجلسة العامة التأسيسية بقاعة البلدية، برعاية JCI الحمامات.", "en": "Founding general assembly at the municipal hall, sponsored by JCI Hammamet." } },
-      { "date": "2021", "text": { "fr": "Sept formations en ligne, la plupart avec d’autres JCI.", "ar": "سبع دورات تكوينية عن بعد، أغلبها مع غرف أخرى.", "en": "Seven online training sessions, most of them with other JCI organisations." } },
-      { "date": "2024", "text": { "fr": "Le festival du patrimoine المعمورة زمان et des journées sur l’agriculture biologique.", "ar": "مهرجان التراث «المعمورة زمان» وأيام تحسيسية حول الفلاحة البيولوجية.", "en": "The heritage festival المعمورة زمان and awareness days on organic farming." } },
-      { "date": "2025", "text": { "fr": "DigiCamp avec JCI Kairouan, Junior Canva pour les enfants et un accompagnement des bacheliers.", "ar": "DigiCamp مع JCI القيروان، وJunior Canva للأطفال، ومرافقة تلاميذ الباكالوريا.", "en": "DigiCamp with JCI Kairouan, Junior Canva for children, and support for baccalaureate students." } },
-      { "date": "2026", "text": { "fr": "Foundou el Maamoura : 20 vidéos sur le patrimoine local et 1 500 000 vues.", "ar": "«فوندو المعمورة»: 20 فيديو حول التراث المحلي و1,500,000 مشاهدة.", "en": "Foundou el Maamoura: 20 videos on local heritage and 1,500,000 views." } }
+      {
+        "date": { "fr": "6 juin 2020", "ar": "6 جوان 2020", "en": "6 June 2020" },
+        "text": { "fr": "Les membres fondateurs se retrouvent pour une première journée d’intégration.", "ar": "يلتقي الأعضاء المؤسسون في أول يوم إدماج.", "en": "The founding members meet for a first integration day." }
+      },
+      {
+        "date": { "fr": "30 août 2020", "ar": "30 أوت 2020", "en": "30 August 2020" },
+        "text": { "fr": "Assemblée générale constitutive à la salle municipale, avec JCI Hammamet pour marraine.", "ar": "الجلسة العامة التأسيسية بقاعة البلدية، برعاية JCI الحمامات.", "en": "Founding general assembly at the municipal hall, sponsored by JCI Hammamet." }
+      },
+      {
+        "date": "2021",
+        "text": { "fr": "Sept formations en ligne, la plupart avec d’autres JCI.", "ar": "سبع دورات تكوينية عن بعد، أغلبها مع غرف أخرى.", "en": "Seven online training sessions, most of them with other JCI organisations." }
+      },
+      {
+        "date": "2024",
+        "text": { "fr": "Le festival du patrimoine المعمورة زمان et des journées sur l’agriculture biologique.", "ar": "مهرجان التراث «المعمورة زمان» وأيام تحسيسية حول الفلاحة البيولوجية.", "en": "The heritage festival المعمورة زمان and awareness days on organic farming." }
+      },
+      {
+        "date": "2025",
+        "text": { "fr": "DigiCamp avec JCI Kairouan, Junior Canva pour les enfants et un accompagnement des bacheliers.", "ar": "DigiCamp مع JCI القيروان، وJunior Canva للأطفال، ومرافقة تلاميذ الباكالوريا.", "en": "DigiCamp with JCI Kairouan, Junior Canva for children, and support for baccalaureate students." }
+      },
+      {
+        "date": "2026",
+        "text": { "fr": "Foundou el Maamoura : 20 vidéos et 1 500 000 vues. Le club Code & Play et les formations Boosti مشروعك.", "ar": "«فوندو المعمورة»: 20 فيديو و1,500,000 مشاهدة. نادي Code & Play ودورات Boosti مشروعك.", "en": "Foundou el Maamoura: 20 videos and 1,500,000 views. The Code & Play club and the Boosti مشروعك training." }
+      }
     ],
     "visionTitle": { "fr": "Notre vision", "ar": "رؤيتنا", "en": "Our vision" },
     "vision": { "fr": "Être le premier réseau mondial de jeunes leaders.", "ar": "أن نكون الشبكة العالمية الأولى للقادة الشباب.", "en": "To be the foremost global network of young leaders." },
@@ -64,135 +82,55 @@
       {
         "title": "JCI International",
         "text": [
-          {
-            "fr": "La Jeune Chambre Internationale est une organisation mondiale à but non lucratif pour les jeunes de 18 à 40 ans. Ses membres partagent une conviction : pour créer des changements positifs, il faut s’améliorer soi-même autant que le monde autour de soi.",
-            "ar": "الغرفة الفتية العالمية منظمة عالمية غير ربحية للشباب من 18 إلى 40 سنة. يؤمن أعضاؤها بأن إحداث تغيير إيجابي يبدأ بتطوير أنفسنا والعالم من حولنا.",
-            "en": "Junior Chamber International is a worldwide non-profit organisation for young people aged 18 to 40. Its members share one belief: to create positive change, we must improve ourselves as well as the world around us."
-          },
-          {
-            "fr": "Elle est présente notamment à l’ONU, à l’UNESCO, à l’UNICEF et à la Chambre de commerce internationale. L’action est locale, les principes et l’influence sont mondiaux.",
-            "ar": "وهي حاضرة خاصة لدى الأمم المتحدة واليونسكو واليونيسف وغرفة التجارة الدولية. العمل محلي، أما المبادئ والتأثير فعالميان.",
-            "en": "It is present at the UN, UNESCO, UNICEF and the International Chamber of Commerce, among others. The action is local; the principles and influence are global."
-          }
+          { "fr": "La Jeune Chambre Internationale est une organisation mondiale à but non lucratif pour les jeunes de 18 à 40 ans. Ses membres partagent une conviction : pour créer des changements positifs, il faut s’améliorer soi-même autant que le monde autour de soi.", "ar": "الغرفة الفتية العالمية منظمة عالمية غير ربحية للشباب من 18 إلى 40 سنة. يؤمن أعضاؤها بأن إحداث تغيير إيجابي يبدأ بتطوير أنفسنا والعالم من حولنا.", "en": "Junior Chamber International is a worldwide non-profit organisation for young people aged 18 to 40. Its members share one belief: to create positive change, we must improve ourselves as well as the world around us." },
+          { "fr": "Elle est présente notamment à l’ONU, à l’UNESCO, à l’UNICEF et à la Chambre de commerce internationale. L’action est locale, les principes et l’influence sont mondiaux.", "ar": "وهي حاضرة خاصة لدى الأمم المتحدة واليونسكو واليونيسف وغرفة التجارة الدولية. العمل محلي، أما المبادئ والتأثير فعالميان.", "en": "It is present at the UN, UNESCO, UNICEF and the International Chamber of Commerce, among others. The action is local; the principles and influence are global." }
         ],
         "figures": [
           {
-            "value": {
-              "fr": "5 000",
-              "ar": "5,000",
-              "en": "5,000"
-            },
-            "label": {
-              "fr": "communautés dans le monde",
-              "ar": "مجتمع محلي في العالم",
-              "en": "communities worldwide"
-            }
+            "value": { "fr": "5 000", "ar": "5,000", "en": "5,000" },
+            "label": { "fr": "communautés dans le monde", "ar": "مجتمع محلي في العالم", "en": "communities worldwide" }
           },
           {
             "value": "100+",
-            "label": {
-              "fr": "pays avec des membres JCI",
-              "ar": "بلد فيه أعضاء JCI",
-              "en": "countries with JCI members"
-            }
+            "label": { "fr": "pays avec des membres JCI", "ar": "بلد فيه أعضاء JCI", "en": "countries with JCI members" }
           }
         ]
       },
       {
-        "title": {
-          "fr": "JCI Tunisie",
-          "ar": "JCI تونس",
-          "en": "JCI Tunisia"
-        },
+        "title": { "fr": "JCI Tunisie", "ar": "JCI تونس", "en": "JCI Tunisia" },
         "text": [
-          {
-            "fr": "Fondée en 1961, JCI Tunisie forme des leaders responsables et engagés, au service du développement durable du pays. Le décret n° 83/115 du 12 février 1983 la classe parmi les organisations d’intérêt national.",
-            "ar": "تأسست JCI تونس سنة 1961، وهي تكوّن قادة مسؤولين وملتزمين في خدمة التنمية المستدامة للبلاد. وقد صُنّفت ضمن المنظمات ذات المصلحة الوطنية بالأمر عدد 115 لسنة 1983 المؤرخ في 12 فيفري 1983.",
-            "en": "Founded in 1961, JCI Tunisia trains responsible, committed leaders who serve the country’s sustainable development. Decree no. 83/115 of 12 February 1983 lists it among the organisations of national interest."
-          },
-          {
-            "fr": "Présente dans les 24 gouvernorats, elle est classée 1re en Afrique et au Moyen-Orient, et 8e dans le monde.",
-            "ar": "وهي حاضرة في الولايات الـ24، والأولى في إفريقيا والشرق الأوسط، والثامنة عالميًا.",
-            "en": "Active in all 24 governorates, it ranks 1st in Africa and the Middle East, and 8th in the world."
-          }
+          { "fr": "Fondée en 1961, JCI Tunisie forme des leaders responsables et engagés, au service du développement durable du pays. Le décret n° 83/115 du 12 février 1983 la classe parmi les organisations d’intérêt national.", "ar": "تأسست JCI تونس سنة 1961، وهي تكوّن قادة مسؤولين وملتزمين في خدمة التنمية المستدامة للبلاد. وقد صُنّفت ضمن المنظمات ذات المصلحة الوطنية بالأمر عدد 115 لسنة 1983 المؤرخ في 12 فيفري 1983.", "en": "Founded in 1961, JCI Tunisia trains responsible, committed leaders who serve the country’s sustainable development. Decree no. 83/115 of 12 February 1983 lists it among the organisations of national interest." },
+          { "fr": "Présente dans les 24 gouvernorats, elle est classée 1re en Afrique et au Moyen-Orient, et 8e dans le monde.", "ar": "وهي حاضرة في الولايات الـ24، والأولى في إفريقيا والشرق الأوسط، والثامنة عالميًا.", "en": "Active in all 24 governorates, it ranks 1st in Africa and the Middle East, and 8th in the world." }
         ],
         "figures": [
           {
             "value": "170+",
-            "label": {
-              "fr": "organisations locales",
-              "ar": "منظمة محلية",
-              "en": "local organisations"
-            }
+            "label": { "fr": "organisations locales", "ar": "منظمة محلية", "en": "local organisations" }
           },
           {
-            "value": {
-              "fr": "4 000",
-              "ar": "4,000",
-              "en": "4,000"
-            },
-            "label": {
-              "fr": "membres en Tunisie (environ)",
-              "ar": "عضو في تونس (تقريبًا)",
-              "en": "members (approximate)"
-            }
+            "value": { "fr": "4 000", "ar": "4,000", "en": "4,000" },
+            "label": { "fr": "membres en Tunisie (environ)", "ar": "عضو في تونس (تقريبًا)", "en": "members (approximate)" }
           }
         ]
       }
     ],
-    "missionsTitle": {
-      "fr": "Les missions de JCI Tunisie",
-      "ar": "مهام JCI تونس",
-      "en": "What JCI Tunisia does"
-    },
+    "missionsTitle": { "fr": "Les missions de JCI Tunisie", "ar": "مهام JCI تونس", "en": "What JCI Tunisia does" },
     "missions": [
       {
-        "title": {
-          "fr": "Leadership et formation",
-          "ar": "القيادة والتكوين",
-          "en": "Leadership and training"
-        },
-        "text": {
-          "fr": "Des formations, séminaires et ateliers pour progresser, personnellement et professionnellement.",
-          "ar": "دورات وندوات وورشات للتطور على الصعيدين الشخصي والمهني.",
-          "en": "Courses, seminars and workshops for personal and professional growth."
-        }
+        "title": { "fr": "Leadership et formation", "ar": "القيادة والتكوين", "en": "Leadership and training" },
+        "text": { "fr": "Des formations, séminaires et ateliers pour progresser, personnellement et professionnellement.", "ar": "دورات وندوات وورشات للتطور على الصعيدين الشخصي والمهني.", "en": "Courses, seminars and workshops for personal and professional growth." }
       },
       {
-        "title": {
-          "fr": "Action communautaire",
-          "ar": "العمل المجتمعي",
-          "en": "Community action"
-        },
-        "text": {
-          "fr": "Des projets à fort impact social, en lien avec les Objectifs de développement durable de l’ONU.",
-          "ar": "مشاريع ذات أثر اجتماعي كبير، مرتبطة بأهداف الأمم المتحدة للتنمية المستدامة.",
-          "en": "Projects with a strong social impact, linked to the UN Sustainable Development Goals."
-        }
+        "title": { "fr": "Action communautaire", "ar": "العمل المجتمعي", "en": "Community action" },
+        "text": { "fr": "Des projets à fort impact social, en lien avec les Objectifs de développement durable de l’ONU.", "ar": "مشاريع ذات أثر اجتماعي كبير، مرتبطة بأهداف الأمم المتحدة للتنمية المستدامة.", "en": "Projects with a strong social impact, linked to the UN Sustainable Development Goals." }
       },
       {
-        "title": {
-          "fr": "Entrepreneuriat et innovation",
-          "ar": "ريادة الأعمال والابتكار",
-          "en": "Entrepreneurship and innovation"
-        },
-        "text": {
-          "fr": "Un encouragement aux initiatives, surtout celles des jeunes Tunisiens.",
-          "ar": "تشجيع المبادرات، وخاصة مبادرات الشباب التونسي.",
-          "en": "Encouragement for new initiatives, especially from young Tunisians."
-        }
+        "title": { "fr": "Entrepreneuriat et innovation", "ar": "ريادة الأعمال والابتكار", "en": "Entrepreneurship and innovation" },
+        "text": { "fr": "Un encouragement aux initiatives, surtout celles des jeunes Tunisiens.", "ar": "تشجيع المبادرات، وخاصة مبادرات الشباب التونسي.", "en": "Encouragement for new initiatives, especially from young Tunisians." }
       },
       {
-        "title": {
-          "fr": "Collaboration internationale",
-          "ar": "التعاون الدولي",
-          "en": "International collaboration"
-        },
-        "text": {
-          "fr": "Des échanges d’expériences et de bonnes pratiques avec les JCI d’autres pays.",
-          "ar": "تبادل التجارب والممارسات الجيدة مع غرف JCI في بلدان أخرى.",
-          "en": "Sharing experience and good practice with JCI organisations in other countries."
-        }
+        "title": { "fr": "Collaboration internationale", "ar": "التعاون الدولي", "en": "International collaboration" },
+        "text": { "fr": "Des échanges d’expériences et de bonnes pratiques avec les JCI d’autres pays.", "ar": "تبادل التجارب والممارسات الجيدة مع غرف JCI في بلدان أخرى.", "en": "Sharing experience and good practice with JCI organisations in other countries." }
       }
     ]
   },
@@ -210,35 +148,99 @@
     "previous": { "fr": "Année précédente :", "ar": "السنة السابقة:", "en": "Previous year:" },
     "next": { "fr": "Année suivante :", "ar": "السنة الموالية:", "en": "Next year:" },
     "all": { "fr": "Toutes les années", "ar": "كل السنوات", "en": "All years" },
-    "otherYears": { "fr": "Autres années", "ar": "سنوات أخرى", "en": "Other years" }
+    "otherYears": { "fr": "Autres années", "ar": "سنوات أخرى", "en": "Other years" },
+    "meetings": { "fr": "Rencontres JCI", "ar": "لقاءات JCI", "en": "JCI meetings" }
   },
   "programs": {
     "nav": { "fr": "Nos programmes", "ar": "برامجنا", "en": "Our programmes" },
     "intro": { "fr": "Quatre domaines dans lesquels nos membres apprennent et agissent.", "ar": "أربعة مجالات يتعلّم فيها أعضاؤنا ويعملون.", "en": "Four areas in which our members learn and act." },
     "examples": { "fr": "Exemples", "ar": "أمثلة", "en": "Examples" },
     "areas": [
-      { "photos": ["trainer-talks-members-around-meeting-table.jpg", "members-around-oval-table-during-session.jpg", "trainer-speaks-beside-projected-slide.jpg"], "title": { "fr": "Formation et leadership", "ar": "التكوين والقيادة", "en": "Training and leadership" }, "text": { "fr": "Les membres se forment à la prise de parole, à la gestion de projet, à la conduite de réunion et au travail d’équipe.", "ar": "يتكوّن الأعضاء في فن الخطابة وإدارة المشاريع وتسيير الجلسات والعمل ضمن الفريق.", "en": "Members train in public speaking, project management, running a meeting and teamwork." }, "examples": { "fr": "14 formations en 2020, 7 séances en ligne début 2021, DigiCamp en 2025", "ar": "14 دورة تكوينية سنة 2020، و7 حصص عن بعد في بداية 2021، وDigiCamp سنة 2025", "en": "14 training sessions in 2020, 7 online sessions in early 2021, DigiCamp in 2025" } },
-      { "photos": ["volunteers-fill-blue-bags-litter-beach.jpg", "four-people-stand-around-schoolbags-collected.jpg", "two-volunteers-put-up-prevention-poster.jpg"], "title": { "fr": "Impact communautaire", "ar": "التأثير في المجتمع", "en": "Community impact" }, "text": { "fr": "Des actions qui répondent à un besoin de la ville, avec la municipalité et les associations locales.", "ar": "أعمال تستجيب لحاجة في المدينة، مع البلدية والجمعيات المحلية.", "en": "Actions that answer a need in the town, with the municipality and local associations." }, "examples": { "fr": "Collecte de fournitures scolaires, nettoyage de la plage, sensibilisation au Covid-19", "ar": "جمع الأدوات المدرسية، نظافة الشاطئ، التوعية حول كوفيد-19", "en": "School supplies collection, beach clean-up, Covid-19 awareness" } },
-      { "photos": ["presenter-interviews-older-woman-sorting-green.jpg", "musicians-white-drums-seated-front-woven.jpg", "woman-speaks-into-microphone-beside-clay.jpg"], "title": { "fr": "Culture et patrimoine", "ar": "الثقافة والتراث", "en": "Culture and heritage" }, "text": { "fr": "Nous faisons connaître les métiers, l’histoire et les habitants de Maamoura.", "ar": "نعرّف بحرف المعمورة وتاريخها وأهلها.", "en": "We make the crafts, history and people of Maamoura better known." }, "examples": { "fr": "Foundou el Maamoura, المعمورة زمان", "ar": "فوندو المعمورة، المعمورة زمان", "en": "Foundou el Maamoura, المعمورة زمان" } },
-      { "photos": ["poster-second-cap-bon-forum-map.jpg"], "title": { "fr": "International et networking", "ar": "العلاقات الدولية والتشبيك", "en": "International and networking" }, "text": { "fr": "Nous rencontrons d’autres JCI et travaillons avec elles, dans la région et au-delà.", "ar": "نلتقي بغرف أخرى ونعمل معها، في الجهة وخارجها.", "en": "We meet and work with other JCI organisations, in the region and beyond." }, "examples": { "fr": "Forum du Cap-Bon 2020, initiative régionale de Nabeul 2026", "ar": "منتدى الوطن القبلي 2020، المبادرة الجهوية بنابل 2026", "en": "Cap Bon Forum 2020, Nabeul regional initiative 2026" } }
+      {
+        "photos": ["trainer-talks-members-around-meeting-table.jpg", "members-around-oval-table-during-session.jpg", "trainer-speaks-beside-projected-slide.jpg"],
+        "title": { "fr": "Formation et leadership", "ar": "التكوين والقيادة", "en": "Training and leadership" },
+        "text": { "fr": "Les membres se forment à la prise de parole, à la gestion de projet, à la conduite de réunion et au travail d’équipe.", "ar": "يتكوّن الأعضاء في فن الخطابة وإدارة المشاريع وتسيير الجلسات والعمل ضمن الفريق.", "en": "Members train in public speaking, project management, running a meeting and teamwork." },
+        "examples": { "fr": "14 formations en 2020, DigiCamp en 2025, 10 formations en 2026", "ar": "14 دورة تكوينية سنة 2020، وDigiCamp سنة 2025، و10 دورات سنة 2026", "en": "14 training sessions in 2020, DigiCamp in 2025, 10 training sessions in 2026" }
+      },
+      {
+        "photos": ["volunteers-fill-blue-bags-litter-beach.jpg", "four-people-stand-around-schoolbags-collected.jpg", "two-volunteers-put-up-prevention-poster.jpg"],
+        "title": { "fr": "Impact communautaire", "ar": "التأثير في المجتمع", "en": "Community impact" },
+        "text": { "fr": "Des actions qui répondent à un besoin de la ville, avec la municipalité et les associations locales.", "ar": "أعمال تستجيب لحاجة في المدينة، مع البلدية والجمعيات المحلية.", "en": "Actions that answer a need in the town, with the municipality and local associations." },
+        "examples": { "fr": "Collecte de fournitures scolaires, nettoyage de la plage, club Code & Play", "ar": "جمع الأدوات المدرسية، نظافة الشاطئ، نادي Code & Play", "en": "School supplies collection, beach clean-up, Code & Play club" }
+      },
+      {
+        "photos": ["presenter-interviews-older-woman-sorting-green.jpg", "musicians-white-drums-seated-front-woven.jpg", "woman-speaks-into-microphone-beside-clay.jpg"],
+        "title": { "fr": "Culture et patrimoine", "ar": "الثقافة والتراث", "en": "Culture and heritage" },
+        "text": { "fr": "Nous faisons connaître les métiers, l’histoire et les habitants de Maamoura.", "ar": "نعرّف بحرف المعمورة وتاريخها وأهلها.", "en": "We make the crafts, history and people of Maamoura better known." },
+        "examples": { "fr": "Foundou el Maamoura, المعمورة زمان", "ar": "فوندو المعمورة، المعمورة زمان", "en": "Foundou el Maamoura, المعمورة زمان" }
+      },
+      {
+        "photos": ["poster-second-cap-bon-forum-map.jpg"],
+        "title": { "fr": "International et networking", "ar": "العلاقات الدولية والتشبيك", "en": "International and networking" },
+        "text": { "fr": "Nous rencontrons d’autres JCI et travaillons avec elles, dans la région et au-delà.", "ar": "نلتقي بغرف أخرى ونعمل معها، في الجهة وخارجها.", "en": "We meet and work with other JCI organisations, in the region and beyond." },
+        "examples": { "fr": "Forum du Cap-Bon 2020, journée du thème national et 10 rencontres JCI en 2026", "ar": "منتدى الوطن القبلي 2020، يوم المحور الوطني و10 لقاءات JCI سنة 2026", "en": "Cap Bon Forum 2020, national theme day and 10 JCI meetings in 2026" }
+      }
     ],
     "themesTitle": { "fr": "Quatre types de projets depuis 2020", "ar": "أربعة أنواع من المشاريع منذ 2020", "en": "Four types of project since 2020" },
     "themes": [
-      { "photo": "woman-speaks-into-microphone-beside-clay.jpg", "title": { "fr": "Héritage et patrimoine", "ar": "التراث", "en": "Heritage" }, "projects": [
-        { "year": 2026, "title": { "fr": "Foundou el Maamoura", "ar": "فوندو المعمورة", "en": "Foundou el Maamoura" } },
-        { "year": 2024, "title": "المعمورة زمان" } ] },
-      { "photo": "children-working-laptops-around-tables-library.jpg", "title": { "fr": "Éducation", "ar": "التربية والتعليم", "en": "Education" }, "projects": [
-        { "year": 2025, "title": "Junior Canva" },
-        { "year": 2025, "title": { "fr": "Motivation des bacheliers", "ar": "تحفيز تلاميذ الباكالوريا", "en": "Motivating baccalaureate students" } },
-        { "year": 2024, "title": "متعاونين كلنا ناجحين" },
-        { "year": 2020, "title": { "fr": "Formation en bureautique", "ar": "دورة تكوينية في الإعلامية المكتبية", "en": "Office software training" } } ] },
-      { "photo": "members-around-long-tables-listen-trainer.jpg", "title": { "fr": "Entrepreneuriat", "ar": "ريادة الأعمال", "en": "Entrepreneurship" }, "projects": [
-        { "year": 2025, "title": "DigiCamp" },
-          { "year": 2021, "title": { "fr": "Forum : les premiers pas vers le professionnalisme", "ar": "منتدى: الخطوات الأولى نحو الحياة المهنية", "en": "Forum: first steps towards professional life" } },
-        { "year": 2020, "title": { "fr": "Formation en sponsoring", "ar": "دورة تكوينية في الرعاية", "en": "Sponsorship training" } } ] },
-      { "photo": "volunteers-spread-along-shore-collect-litter.jpg", "title": { "fr": "Environnement", "ar": "البيئة", "en": "Environment" }, "projects": [
-        { "year": 2024, "title": { "fr": "Journées sur l’agriculture biologique", "ar": "أيام حول الفلاحة البيولوجية", "en": "Organic farming days" } },
-        { "year": 2020, "title": { "fr": "Nettoyage de la plage", "ar": "نظافة الشاطئ", "en": "Beach clean-up" } } ] }
+      {
+        "photo": "woman-speaks-into-microphone-beside-clay.jpg",
+        "title": { "fr": "Héritage et patrimoine", "ar": "التراث", "en": "Heritage" },
+        "projects": [
+          {
+            "year": 2026,
+            "title": { "fr": "Foundou el Maamoura", "ar": "فوندو المعمورة", "en": "Foundou el Maamoura" }
+          },
+          { "year": 2024, "title": "المعمورة زمان" }
+        ]
+      },
+      {
+        "photo": "children-working-laptops-around-tables-library.jpg",
+        "title": { "fr": "Éducation", "ar": "التربية والتعليم", "en": "Education" },
+        "projects": [
+          { "year": 2026, "title": "Code & Play" },
+          { "year": 2025, "title": "Junior Canva" },
+          {
+            "year": 2025,
+            "title": { "fr": "Motivation des bacheliers", "ar": "تحفيز تلاميذ الباكالوريا", "en": "Motivating baccalaureate students" }
+          },
+          { "year": 2024, "title": "متعاونين كلنا ناجحين" },
+          {
+            "year": 2020,
+            "title": { "fr": "Formation en bureautique", "ar": "دورة تكوينية في الإعلامية المكتبية", "en": "Office software training" }
+          }
+        ]
+      },
+      {
+        "photo": "members-around-long-tables-listen-trainer.jpg",
+        "title": { "fr": "Entrepreneuriat", "ar": "ريادة الأعمال", "en": "Entrepreneurship" },
+        "projects": [
+          { "year": 2026, "title": "Boosti مشروعك" },
+          { "year": 2025, "title": "DigiCamp" },
+          {
+            "year": 2021,
+            "title": { "fr": "Forum : les premiers pas vers le professionnalisme", "ar": "منتدى: الخطوات الأولى نحو الحياة المهنية", "en": "Forum: first steps towards professional life" }
+          },
+          {
+            "year": 2020,
+            "title": { "fr": "Formation en sponsoring", "ar": "دورة تكوينية في الرعاية", "en": "Sponsorship training" }
+          }
+        ]
+      },
+      {
+        "photo": "volunteers-spread-along-shore-collect-litter.jpg",
+        "title": { "fr": "Environnement", "ar": "البيئة", "en": "Environment" },
+        "projects": [
+          {
+            "year": 2024,
+            "title": { "fr": "Journées sur l’agriculture biologique", "ar": "أيام حول الفلاحة البيولوجية", "en": "Organic farming days" }
+          },
+          {
+            "year": 2020,
+            "title": { "fr": "Nettoyage de la plage", "ar": "نظافة الشاطئ", "en": "Beach clean-up" }
+          }
+        ]
+      }
     ]
   },
   "partners": {
@@ -262,15 +264,36 @@
     "partnerTitle": { "fr": "Votre soutien, visible dans la ville", "ar": "دعمكم ظاهر في المدينة", "en": "Your support, visible in the town" },
     "partnerIntro": { "fr": "Vous choisissez un projet et nous le réalisons avec nos bénévoles. Vous voyez où va votre soutien, et Maamoura voit qui l’a rendu possible.", "ar": "تختارون مشروعًا وننجزه مع متطوّعينا. ترون أين ذهب دعمكم، وترى المعمورة من جعله ممكنًا.", "en": "You choose a project and we run it with our volunteers. You see where the support went, and Maamoura sees who made it possible." },
     "partnerWays": [
-      { "title": { "fr": "Sponsoriser un projet", "ar": "رعاية مشروع", "en": "Sponsor a project" }, "text": { "fr": "Financez un projet du début à la fin.", "ar": "تمويل مشروع من البداية إلى النهاية.", "en": "Fund one project from start to finish." }, "get": { "fr": "Vous recevez : votre nom sur le projet, et un bilan avec photos et résultats.", "ar": "تحصلون على: اسمكم على المشروع، وتقرير بالصور والنتائج.", "en": "You get: your name on the project, and a report with photos and results." } },
-      { "title": { "fr": "Donner en nature", "ar": "دعم عيني", "en": "Give in kind" }, "text": { "fr": "Offrez une salle, du matériel, l’impression, les repas ou le transport.", "ar": "توفير قاعة أو معدّات أو طباعة أو طعام أو نقل.", "en": "Lend a venue, equipment, printing, food or transport." }, "get": { "fr": "Vous recevez : nos remerciements pendant l’événement et sur nos réseaux.", "ar": "تحصلون على: شكر خلال التظاهرة وعلى صفحاتنا.", "en": "You get: thanks at the event and on our social pages." } },
-      { "title": { "fr": "Partager votre expertise", "ar": "مشاركة الخبرة", "en": "Share your expertise" }, "text": { "fr": "Formez ou accompagnez nos membres, un jour ou une saison.", "ar": "تكوين أعضائنا أو مرافقتهم ليوم أو لموسم.", "en": "Train or mentor our members for a day or a season." }, "get": { "fr": "Vous recevez : un contact direct avec des jeunes motivés de la région.", "ar": "تحصلون على: تواصل مباشر مع شباب متحمّس من الجهة.", "en": "You get: direct contact with motivated young people in the region." } }
+      {
+        "title": { "fr": "Sponsoriser un projet", "ar": "رعاية مشروع", "en": "Sponsor a project" },
+        "text": { "fr": "Financez un projet du début à la fin.", "ar": "تمويل مشروع من البداية إلى النهاية.", "en": "Fund one project from start to finish." },
+        "get": { "fr": "Vous recevez : votre nom sur le projet, et un bilan avec photos et résultats.", "ar": "تحصلون على: اسمكم على المشروع، وتقرير بالصور والنتائج.", "en": "You get: your name on the project, and a report with photos and results." }
+      },
+      {
+        "title": { "fr": "Donner en nature", "ar": "دعم عيني", "en": "Give in kind" },
+        "text": { "fr": "Offrez une salle, du matériel, l’impression, les repas ou le transport.", "ar": "توفير قاعة أو معدّات أو طباعة أو طعام أو نقل.", "en": "Lend a venue, equipment, printing, food or transport." },
+        "get": { "fr": "Vous recevez : nos remerciements pendant l’événement et sur nos réseaux.", "ar": "تحصلون على: شكر خلال التظاهرة وعلى صفحاتنا.", "en": "You get: thanks at the event and on our social pages." }
+      },
+      {
+        "title": { "fr": "Partager votre expertise", "ar": "مشاركة الخبرة", "en": "Share your expertise" },
+        "text": { "fr": "Formez ou accompagnez nos membres, un jour ou une saison.", "ar": "تكوين أعضائنا أو مرافقتهم ليوم أو لموسم.", "en": "Train or mentor our members for a day or a season." },
+        "get": { "fr": "Vous recevez : un contact direct avec des jeunes motivés de la région.", "ar": "تحصلون على: تواصل مباشر مع شباب متحمّس من الجهة.", "en": "You get: direct contact with motivated young people in the region." }
+      }
     ],
     "joinTitle": { "fr": "Rejoindre JCI Maamoura", "ar": "الانضمام إلى JCI المعمورة", "en": "Join JCI Maamoura" },
     "joinSteps": [
-      { "title": { "fr": "1. Inscrivez-vous", "ar": "1. سجّل", "en": "1. Apply" }, "text": { "fr": "Remplissez le formulaire de recrutement et dites-nous ce qui vous intéresse.", "ar": "املأ استمارة الانتداب وأخبرنا بما يهمّك.", "en": "Fill in the recruitment form and tell us what interests you." } },
-      { "title": { "fr": "2. Rencontrez-nous", "ar": "2. قابلنا", "en": "2. Meet us" }, "text": { "fr": "Nous échangeons avec chaque candidat pendant nos journées de recrutement.", "ar": "نتحاور مع كل مترشح خلال أيام الانتداب.", "en": "We talk with each candidate during our recruitment days." } },
-      { "title": { "fr": "3. Participez", "ar": "3. شارك", "en": "3. Take part" }, "text": { "fr": "Vous commencez comme membre observateur, avec une journée d’intégration et des formations.", "ar": "تبدأ كعضو ملاحظ، مع يوم إدماج ودورات تكوينية.", "en": "You start as an observer member, with an integration day and training." } }
+      {
+        "title": { "fr": "1. Inscrivez-vous", "ar": "1. سجّل", "en": "1. Apply" },
+        "text": { "fr": "Remplissez le formulaire de recrutement et dites-nous ce qui vous intéresse.", "ar": "املأ استمارة الانتداب وأخبرنا بما يهمّك.", "en": "Fill in the recruitment form and tell us what interests you." }
+      },
+      {
+        "title": { "fr": "2. Rencontrez-nous", "ar": "2. قابلنا", "en": "2. Meet us" },
+        "text": { "fr": "Nous échangeons avec chaque candidat pendant nos journées de recrutement.", "ar": "نتحاور مع كل مترشح خلال أيام الانتداب.", "en": "We talk with each candidate during our recruitment days." }
+      },
+      {
+        "title": { "fr": "3. Participez", "ar": "3. شارك", "en": "3. Take part" },
+        "text": { "fr": "Vous commencez comme membre observateur, avec une journée d’intégration et des formations.", "ar": "تبدأ كعضو ملاحظ، مع يوم إدماج ودورات تكوينية.", "en": "You start as an observer member, with an integration day and training." }
+      }
     ]
   },
   "form": {

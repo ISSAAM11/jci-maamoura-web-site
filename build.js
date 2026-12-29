@@ -38,7 +38,7 @@ const attr = v => esc(raw(v));
 const t = v => {
   const s = esc(raw(v)).replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
   if (L.dir === 'rtl') return s;
-  return s.replace(/[\u0600-\u06FF](?:[\u0600-\u06FF\s.]*[\u0600-\u06FF])?(?:\s\d+(?![\d]))?/g, m => `<bdi lang="ar" dir="rtl">${m}</bdi>`);
+  return s.replace(/[\u0600-\u06FF](?:[\u0600-\u06FF\s.…]*[\u0600-\u06FF])?(?:\s\d+(?![\d]))?/g, m => `<bdi lang="ar" dir="rtl">${m}</bdi>`);
 };
 const ltr = v => `<bdi dir="ltr">${esc(raw(v))}</bdi>`;
 const img = f => {
@@ -173,7 +173,7 @@ function home() {
 <div class="btns"><a class="btn" href="projects.html">${t(H.discover)}</a><a class="btn ghost" href="contact.html#partner">${t(T.common.becomePartner)}</a></div></div></div></section>
 <section class="band blue figures"><div class="wrap">${stats(site.figures)}</div></section>
 <section class="band"><div class="wrap stack"><h2>${t(H.projectsTitle)}</h2><div class="cards highlights">${featured.slice(0, 4).map((a, i) => card(a, ['lead-card', 'lead-card flip'][i])).join('')}</div><p><a class="more" href="projects.html">${t(H.allProjects)}</a></p></div></section>
-<section class="band mist"><div class="wrap stack"><h2>${t(H.partnersTitle)}</h2><ul class="logos">${site.partners.map(p => `<li><a href="partners.html"><img src="${img(p.logo)}" alt="${attr(p.name)}" loading="lazy"></a></li>`).join('')}</ul></div></section>
+<section class="band mist"><div class="wrap stack"><h2>${t(H.partnersTitle)}</h2><ul class="logos">${site.partners.filter(p => p.logo).map(p => `<li><a href="partners.html"><img src="${img(p.logo)}" alt="${attr(p.name)}" loading="lazy"></a></li>`).join('')}</ul></div></section>
 <section class="choices"><div class="choice blue"><h2>${t(T.common.becomePartner)}</h2><p>${t(H.partnerCard)}</p><a class="btn" href="contact.html#partner">${t(T.common.becomePartner)}</a></div><div class="choice teal"><h2>${t(T.common.becomeMember)}</h2><p>${t(H.memberCard)}</p>${memberButton('btn')}</div></section>`, 'index.html');
 }
 
@@ -230,7 +230,7 @@ function programs() {
 function partners() {
   const P = T.partners;
   page('partners.html', P.title, P.intro, head(P.title, P.intro) + `
-<section class="flush pad-bottom"><div class="wrap"><div class="partner-grid">${site.partners.map(p => `<article><div class="frame"><img src="${img(p.logo)}" alt="" loading="lazy"></div><h2>${t(p.name)}</h2><p>${t(p.text)}</p></article>`).join('')}</div></div></section>
+<section class="flush pad-bottom"><div class="wrap"><div class="partner-grid">${site.partners.map(p => `<article><div class="frame">${p.logo ? `<img src="${img(p.logo)}" alt="" loading="lazy">` : `<span aria-hidden="true">${t(p.name)}</span>`}</div><h2>${t(p.name)}</h2><p>${t(p.text)}</p></article>`).join('')}</div></div></section>
 <section class="band blue"><div class="wrap cta"><div><h2>${t(P.ctaTitle)}</h2><p class="lead">${t(P.ctaText)}</p></div><a class="btn" href="contact.html#partner">${t(T.common.becomePartner)}</a></div></section>`, 'partners.html');
 }
 
@@ -247,7 +247,7 @@ function contact() {
 function yearPage(y, i) {
   const Y = T.year;
   const hasTraining = y.trainings || y.sessions || y.forum || (y.plannedTrainings && !y.actionsIntro);
-  const jump = [['actions', Y.actions, true], ['members', Y.members, y.members], ['training', Y.trainings, hasTraining]].filter(j => j[2]);
+  const jump = [['actions', Y.actions, true], ['members', Y.members, y.members], ['training', Y.trainings, hasTraining], ['meetings', Y.meetings, y.meetings]].filter(j => j[2]);
   const cover = y.cover || y.actions.flatMap(a => a.photos || [])[0];
   let b = `<section class="year-hero ${y.colour}${cover ? '' : ' plain'}"><div><h1>${y.year}</h1><p>${t(y.summary)}</p>${y.stats ? stats(y.stats) : ''}
 ${jump.length > 1 ? `<p class="jump">${jump.map(j => `<a href="#${j[0]}">${t(j[1])}</a>`).join('')}</p>` : ''}</div>${cover ? picture(cover, true) : ''}</section>`;
@@ -266,6 +266,9 @@ ${y.plannedTrainings && !y.actionsIntro ? planned(y.plannedTitles, y.plannedTrai
   b += y.actionsIntro ? training + actions : actions +
     (y.members ? `<section class="band sky" id="members"><div class="wrap stack"><div class="split"><h2>${t(y.membersTitle)}</h2><p>${t(y.membersIntro)}</p></div><div class="cards three">${y.members.map(a => card(a)).join('')}</div></div></section>` : '') + training;
 
+  if (y.meetings) {
+    b += `<section class="band" id="meetings"><div class="wrap stack"><div class="split"><h2>${t(y.meetingsTitle)}</h2><p>${t(y.meetingsIntro)}</p></div><div class="split top meetings">${y.meetingsPhotos ? gallery(y.meetingsPhotos) : ''}<ul class="agenda">${y.meetings.map(m => `<li><strong>${t(m.title)}</strong><span>${t(m.when)}${m.place ? `<br>${t(m.place)}` : ''}</span></li>`).join('')}</ul></div></div></section>`;
+  }
   if (y.figures) {
     b += `<section class="band"><div class="wrap stack"><h2>${t(y.figuresTitle)}</h2><div class="cards three">${y.figures.map(f => {
       const max = Math.max(...f.rows.map(r => r.value));
